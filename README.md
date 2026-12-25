@@ -57,7 +57,8 @@ engagement counts. Every source is optional and none can fail the build.
 
 | Week | Date | Report | News | Repos | Audio | Emailed |
 |---|---|---|---|---|---|---|
-| `2026-W51` | 2026-12-18 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W51/) | 10 | 3 | 🎧 |  |
+| `2026-W52` | 2026-12-25 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W52/) | 10 | 3 | 🎧 |  |
+| `2026-W51` | 2026-12-18 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W51/) | 10 | 3 | 🎧 | ✅ |
 | `2026-W50` | 2026-12-11 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W50/) | 10 | 3 | 🎧 | ✅ |
 | `2026-W49` | 2026-12-04 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W49/) | 10 | 3 | 🎧 | ✅ |
 | `2026-W48` | 2026-11-27 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W48/) | 10 | 3 | 🎧 | ✅ |
@@ -86,5 +87,5 @@ engagement counts. Every source is optional and none can fail the build.
 | `2026-W24` | 2026-06-12 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W24/) |  | 10 | 🎧 | ✅ |
 | `2026-W23` | 2026-06-05 | [open](https://booya1986.github.io/trending-ai-repos/reports/2026-W23/) |  | 10 | 🎧 | ✅ |
 
-_28 reports._
+_29 reports._
 <!-- REPORTS:END -->

@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b1b1b">
+<title>AI News 2026-W52</title>
+<meta name="description" content="ה-repos והחדשות הבולטים בעולם ה-AI השבוע. פותח ב: deepseek-ai/deepseek-harness">
+<link rel="canonical" href="https://booya1986.github.io/trending-ai-repos/reports/2026-W52/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI News">
+<meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W52/">
+<meta property="og:title" content="AI News — 2026-W52">
+<meta property="og:description" content="ה-repos והחדשות הבולטים בעולם ה-AI השבוע. פותח ב: deepseek-ai/deepseek-harness">
+<meta property="og:image" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W52/og.png">
+<meta property="og:image:secure_url" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W52/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI News — 2026-W52">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI News — 2026-W52">
+<meta name="twitter:description" content="ה-repos והחדשות הבולטים בעולם ה-AI השבוע. פותח ב: deepseek-ai/deepseek-harness">
+<meta name="twitter:image" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W52/og.png">
+
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;&gt;&lt;text y=&quot;.9em&quot; font-size=&quot;90&quot;&gt;&#128293;&lt;/text&gt;&lt;/svg&gt;">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1b1b1b;
+    --bg-elevated: #232323;
+    --fg: #c5c1b9;
+    --fg-strong: #dcdad5;
+    --fg-muted: #a09d96;
+    --fg-subtle: #96928c;
+    --accent: #22c55e;
+    --accent-glow: rgba(34,197,94,0.6);
+    --accent-soft: rgba(34,197,94,0.12);
+    --accent-softer: rgba(34,197,94,0.04);
+    --accent-border: rgba(34,197,94,0.12);
+    --accent-border-hover: rgba(34,197,94,0.3);
+    --shadow-glow-md: 0 0 15px rgba(34,197,94,0.3), 0 0 40px rgba(34,197,94,0.1);
+    --text-glow: 0 0 8px rgba(34,197,94,0.6), 0 0 20px rgba(34,197,94,0.3);
+    --font-sans: 'Noto Sans Hebrew', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-pill: 999px;
+    --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+    --transition-fast: 0.15s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-size: clamp(1rem, 2vw, 1.0625rem);
+    line-height: 1.7;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* ── GRID BACKGROUND ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(34,197,94,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(34,197,94,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 100%);
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px 80px;
+  }
+
+  /* ── TOP BAR ── */
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 10px;
+  }
+  .lang-btn, .share-btn {
+    background: var(--accent-softer);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-pill);
+    color: var(--accent);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 7px 16px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .lang-btn:hover, .share-btn:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent-glow);
+  }
+  .share-btn svg { width: 16px; height: 16px; stroke: var(--accent); }
+  .share-btn.copied { background: var(--accent-soft); }
+  .share-copied {
+    font-size: 0.72rem;
+    color: var(--accent);
+    margin-top: 4px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .share-copied.show { opacity: 1; }
+
+  /* ── HEADER ── */
+  .site-header { margin-bottom: 24px; }
+  .header-eyebrow {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 6px;
+  }
+  .header-title {
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-weight: 700;
+    color: var(--fg-strong);
+    line-height: 1.3;
+    text-shadow: 0 0 30px rgba(34,197,94,0.1);
+    margin-bottom: 4px;
+  }
+  .header-sub {
+    font-size: 0.875rem;
+    color: var(--fg-muted);
+    font-weight: 300;
+  }
+
+  /* ── CUSTOM AUDIO PLAYER ── */
+  .player {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(27,27,27,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--accent-border);
+    padding: 12px 16px;
+    margin: 0 -16px 24px;
+  }
+  .player audio { display: none; }
+
+  .player-ui {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .player-btn {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+    box-shadow: 0 0 12px rgba(34,197,94,0.4);
+  }
+  .player-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(34,197,94,0.6);
+  }
+  .player-btn svg { width: 18px; height: 18px; fill: #0a1a0f; }
+
+  .player-center { flex: 1; min-width: 0; }
+  .player-track {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--fg-strong);
+    margin-bottom: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .player-progress-wrap {
+    position: relative;
+    height: 4px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 2px;
+    cursor: pointer;
+    overflow: hidden;
+  }
+  .player-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    border-radius: 2px;
+    box-shadow: 0 0 6px var(--accent-glow);
+    transition: width 0.1s linear;
+    pointer-events: none;
+  }
+  .player-progress-wrap:hover .player-progress-bar {
+    box-shadow: 0 0 12px var(--accent-glow);
+  }
+
+  .player-time {
+    font-size: 0.72rem;
+    color: var(--fg-subtle);
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+    min-width: 70px;
+    text-align: center;
+  }
+
+  .player-hint {
+    font-size: 0.72rem;
+    color: var(--fg-subtle);
+    margin-top: 7px;
+    letter-spacing: 0.3px;
+  }
+
+  /* ── RUN NOTES ── */
+  .run-notes {
+    background: var(--accent-softer);
+    border: 1px solid var(--accent-border);
+    border-right: 3px solid var(--accent);
+    border-radius: var(--radius-md) 0 0 var(--radius-md);
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    font-size: 0.875rem;
+    color: var(--fg-strong);
+  }
+  [dir="ltr"] .run-notes {
+    border-right: 1px solid var(--accent-border);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  }
+  .run-notes ul { padding-right: 20px; margin-top: 6px; }
+  [dir="ltr"] .run-notes ul { padding-right: 0; padding-left: 20px; }
+
+  /* ── CARDS ── */
+  .card {
+    position: relative;
+    background: var(--accent-softer);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-lg);
+    margin-bottom: 16px;
+    transition: border-color var(--transition), background var(--transition), box-shadow var(--transition);
+  }
+  .card:hover {
+    border-color: var(--accent-border-hover);
+    background: rgba(34,197,94,0.07);
+    box-shadow: var(--shadow-glow-md), 0 12px 32px rgba(0,0,0,0.25);
+  }
+
+  .card__rank {
+    position: absolute;
+    top: -1px;
+    right: 20px;
+    background: var(--accent);
+    color: #0a1a0f;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 3px 10px;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  }
+  [dir="ltr"] .card__rank { right: auto; left: 20px; }
+
+  .card__body { padding: 28px 20px 20px; }
+
+  /* card header: title block + star stat */
+  .card__header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .card__title-block { flex: 1; min-width: 0; }
+  .card__eyebrow {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .card__title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .card__title a {
+    color: var(--fg-strong);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+    word-break: break-word;
+  }
+  .card__title a:hover { color: var(--accent); }
+  .card__org {
+    color: var(--fg-muted);
+    font-weight: 400;
+  }
+
+  .card__stats {
+    flex-shrink: 0;
+    text-align: center;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-md);
+    padding: 8px 12px;
+    min-width: 56px;
+  }
+  .card__stars {
+    color: #f0c674;
+    font-size: 1.1rem;
+    line-height: 1;
+  }
+  .stars-num {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--fg-strong);
+    margin-top: 2px;
+  }
+
+  .card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    margin-bottom: 10px;
+  }
+  .meta-icon { opacity: 0.5; }
+
+  .card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: var(--radius-pill);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    transition: all var(--transition-fast);
+  }
+  .tag:hover {
+    background: rgba(34,197,94,0.16);
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent-glow);
+  }
+
+  /* ── BRIEF SECTIONS ── */
+  .card__content { display: flex; flex-direction: column; gap: 0; }
+
+  .brief-section {
+    padding: 10px 0;
+    border-top: 1px solid var(--accent-border);
+  }
+  .brief-section:first-child { border-top: none; padding-top: 0; }
+
+  .brief-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .brief-text {
+    font-size: 0.9375rem;
+    color: var(--fg-muted);
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* "Why it matters" gets a highlight treatment */
+  .brief-section--matters {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-md);
+    padding: 10px 14px;
+    margin-top: 8px;
+  }
+  .brief-section--matters .brief-label { margin-bottom: 3px; }
+  .brief-section--matters .brief-text {
+    color: var(--fg-strong);
+    font-weight: 400;
+  }
+
+  .desc { font-size: 0.9375rem; color: var(--fg-muted); font-weight: 300; line-height: 1.7; }
+  .label { color: var(--accent); font-weight: 600; }
+
+  /* ── FOOTER ── */
+  .site-footer {
+    margin-top: 40px;
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    text-align: center;
+    border-top: 1px solid var(--accent-border);
+    padding-top: 20px;
+  }
+  a { color: var(--accent); }
+
+  /* ── NEWS ── */
+  .news {
+    margin-bottom: 32px;
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-lg);
+    background: var(--accent-softer);
+    padding: 20px 18px 8px;
+  }
+  .news__eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .news__sub {
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    margin-bottom: 16px;
+  }
+  .news__item {
+    padding: 14px 0;
+    border-top: 1px solid var(--accent-border);
+  }
+  .news__item:first-of-type { border-top: none; padding-top: 0; }
+  .news__tag {
+    display: inline-block;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: var(--radius-pill);
+    padding: 2px 10px;
+    margin-bottom: 6px;
+  }
+  .news__title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.45;
+    margin-bottom: 6px;
+  }
+  .news__title a { text-decoration: none; }
+  .news__title a:hover { text-shadow: var(--text-glow); }
+  .news__text { font-size: 0.88rem; line-height: 1.65; margin-bottom: 4px; }
+  .news__insight { font-size: 0.85rem; line-height: 1.7; color: var(--fg); margin-top: 8px;
+     padding-inline-start: 10px; border-inline-start: 2px solid var(--accent); }
+  .news__cta {
+    display: inline-block; margin-top: 10px; padding: 7px 15px;
+    border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+    text-decoration: none; color: var(--accent);
+    border: 1px solid var(--accent-border); background: var(--accent-softer);
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .news__cta:hover { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .news__source { font-size: 0.72rem; color: var(--fg-subtle); margin-top: 6px; }
+
+  /* ── SECTION HEADINGS ── */
+  .section-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .section-sub {
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    margin-bottom: 14px;
+  }
+
+  /* ── MOBILE SAFETY ── */
+  img, video, audio { max-width: 100%; }
+  .card__title a { word-break: break-word; }
+  .news__title a { word-break: break-word; }
+  @media (max-width: 480px) {
+    .card__body { padding: 28px 14px 16px; }
+    .card__stats { padding: 6px 10px; min-width: 50px; }
+    .player-time { display: none; }
+    .news { padding: 16px 12px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top-bar">
+    <button class="lang-btn" id="langToggle" onclick="toggleLang()">EN</button>
+    <button class="share-btn" id="shareBtn" onclick="shareReport()" aria-label="Share">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+      </svg>
+      <span class="share-label i18n" data-he="שתף" data-en="Share">שתף</span>
+    </button>
+  </div>
+
+  <header class="site-header">
+    <p class="header-eyebrow i18n" data-he="עיכול AI שבועי" data-en="Weekly AI Digest">עיכול AI שבועי</p>
+    <h1 class="header-title i18n" data-he="&#128240; AI News" data-en="&#128240; AI News">&#128240; AI News</h1>
+    <!-- bdi, because in the RTL page "2026-W34 · 2026-08-22" reorders into
+         "W34 · 2026-08-22-2026". Isolating each run keeps them readable. -->
+    <p class="header-sub"><bdi>2026-W52</bdi> &middot; <bdi>2026-12-25</bdi></p>
+  </header>
+
+  <div class="player">
+    <audio id="audio" src="report.mp3" preload="none"></audio>
+    <div class="player-ui">
+      <button class="player-btn" id="playBtn" onclick="togglePlay()" aria-label="Play">
+        <svg id="iconPlay" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="iconPause" viewBox="0 0 24 24" style="display:none"><path d="M6 19h4V5H6zm8-14v14h4V5z"/></svg>
+      </button>
+      <div class="player-center">
+        <div class="player-track i18n" data-he="&#127911; האזן בדרך לעבודה" data-en="&#127911; Listen on your commute">&#127911; האזן בדרך לעבודה</div>
+        <div class="player-progress-wrap" id="progressWrap" onclick="seek(event)">
+          <div class="player-progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+      <div class="player-time" id="playerTime">0:00 / 0:00</div>
+    </div>
+    <p class="player-hint i18n" data-he="לחץ להפעלה · גלול למטה לקריאה" data-en="Tap to play · scroll to read">לחץ להפעלה · גלול למטה לקריאה</p>
+  </div>
+
+  
+
+  
+  <section class="news">
+    <p class="news__eyebrow i18n" data-he="&#128240; 10 הכתבות המובילות" data-en="&#128240; Top 10 Articles">&#128240; 10 הכתבות המובילות</p>
+    <p class="news__sub i18n" data-he="הסיפורים הגדולים ביותר בעולם ה-Gen AI בשבוע האחרון" data-en="The biggest gen AI stories of the past week">הסיפורים הגדולים ביותר בעולם ה-Gen AI בשבוע האחרון</p>
+
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מודל" data-en="Model">מודל</span>
+        <p class="news__title">
+          <a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" target="_blank" rel="noopener"
+             class="i18n" data-he="Anthropic משיקה את Claude Opus 5.6 ו-Sonnet 5.6, מובילה במדד האינטליגנציה" data-en="Anthropic Ships Claude Opus 5.6 and Sonnet 5.6, Tops Intelligence Index">Anthropic משיקה את Claude Opus 5.6 ו-Sonnet 5.6, מובילה במדד האינטליגנציה</a>
+        </p>
+        <p class="news__text i18n" data-he="Anthropic פרסמה את Claude Opus 5.6 ו-Sonnet 5.6. Opus 5.6 תפסה את המקום הראשון במדד האינטליגנציה של Artificial Analysis עם ציון 65, בעלות של פחות מחצי למשימה בהשוואה למודל המוביל הקודם, Fable 5.2." data-en="Anthropic released Claude Opus 5.6 and Sonnet 5.6; Opus 5.6 took the #1 spot on the Artificial Analysis Intelligence Index with a score of 65, costing less than half per task compared to the previous leading model, Fable 5.2.">Anthropic פרסמה את Claude Opus 5.6 ו-Sonnet 5.6. Opus 5.6 תפסה את המקום הראשון במדד האינטליגנציה של Artificial Analysis עם ציון 65, בעלות של פחות מחצי למשימה בהשוואה למודל המוביל הקודם, Fable 5.2.</p>
+        <p class="news__insight i18n" data-he="זו הפעם הראשונה שבה העלות למשימה, ולא רק היכולת הגולמית, הופכת למדד הכותרת, מה שמעיד שתחרות החזית עוברת גם ליעילות ולא רק לאינטליגנציה. למי שבונה agents בפרודקשן על Claude, זו סיבה טובה לבחון מחדש עלויות מול המודלים החדשים לפני מחזור השדרוג הבא." data-en="This is the first time cost-per-task, not just raw capability, is the headline metric, signaling the frontier race is shifting to efficiency as much as intelligence. For anyone building production agents on Claude, it is worth re-benchmarking costs against the new models before the next upgrade cycle.">זו הפעם הראשונה שבה העלות למשימה, ולא רק היכולת הגולמית, הופכת למדד הכותרת, מה שמעיד שתחרות החזית עוברת גם ליעילות ולא רק לאינטליגנציה. למי שבונה agents בפרודקשן על Claude, זו סיבה טובה לבחון מחדש עלויות מול המודלים החדשים לפני מחזור השדרוג הבא.</p>
+        <p class="news__source"><bdi>Simon Willison</bdi> &middot; <bdi>2026-12-21</bdi></p>
+        <a class="news__cta i18n" href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="חברה" data-en="Company">חברה</span>
+        <p class="news__title">
+          <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" target="_blank" rel="noopener"
+             class="i18n" data-he="דו&quot;ח: עשרות אלפי agents מריצים כיום את התפעול הפנימי של Anthropic" data-en="Report: Tens of Thousands of AI Agents Now Run Anthropic&#x27;s Internal Operations">דו&quot;ח: עשרות אלפי agents מריצים כיום את התפעול הפנימי של Anthropic</a>
+        </p>
+        <p class="news__text i18n" data-he="לפי TechCrunch ושני דוחות של חוקרים עצמאיים ששהו בתוך החברה, Anthropic, שהפכה כעת לחברה ציבורית, מופעלת ברובה על ידי עשרות אלפי agents, כאשר העובדים האנושיים מתקשים לעמוד בקצב." data-en="According to TechCrunch and two independent researcher reports embedded at the company, Anthropic, now a publicly traded firm, is largely operated by tens of thousands of AI agents, with human employees struggling to keep pace.">לפי TechCrunch ושני דוחות של חוקרים עצמאיים ששהו בתוך החברה, Anthropic, שהפכה כעת לחברה ציבורית, מופעלת ברובה על ידי עשרות אלפי agents, כאשר העובדים האנושיים מתקשים לעמוד בקצב.</p>
+        <p class="news__insight i18n" data-he="זוהי תצוגה מקדימה אמיתית של איך נראים ארגונים agentic-first כאשר ה-agents עולים במספרם על בני האדם בתפעול היומיומי, לא ניסוי מחשבתי. כדאי לעקוב מקרוב אחרי פערי הפיקוח שזה חושף, כי אותה דינמיקה תופיע בכל צוות שמסתמך באופן נרחב על agents אוטונומיים." data-en="This is a real-world preview of what agentic-first organizations look like once agents outnumber humans in daily operations, not a thought experiment. It is worth watching the oversight gaps it exposes, since the same dynamics will appear in any team relying heavily on autonomous agents.">זוהי תצוגה מקדימה אמיתית של איך נראים ארגונים agentic-first כאשר ה-agents עולים במספרם על בני האדם בתפעול היומיומי, לא ניסוי מחשבתי. כדאי לעקוב מקרוב אחרי פערי הפיקוח שזה חושף, כי אותה דינמיקה תופיע בכל צוות שמסתמך באופן נרחב על agents אוטונומיים.</p>
+        <p class="news__source"><bdi>TechCrunch AI</bdi> &middot; <bdi>2026-12-23</bdi></p>
+        <a class="news__cta i18n" href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="טכניקה" data-en="Technique">טכניקה</span>
+        <p class="news__title">
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" target="_blank" rel="noopener"
+             class="i18n" data-he="Anthropic מגבילה את עזרת Claude במתמטיקה כדי למנוע סיוע לאימון מודלים מתחרים" data-en="Anthropic Throttles Claude&#x27;s Math Help to Block Use in Rival Pretraining">Anthropic מגבילה את עזרת Claude במתמטיקה כדי למנוע סיוע לאימון מודלים מתחרים</a>
+        </p>
+        <p class="news__text i18n" data-he="Anthropic פרסמה את Claude Opus 5.6 ו-Sonnet 5.6, אך חסמה מהמודלים לסייע במשימות מתמטיות מסוימות הקשורות לאימון מודלים מתחרים, מה שעורר תגובה נזעמת מצד מפתחים שכונתה &quot;#DeClaude&quot;." data-en="Anthropic released Claude Opus 5.6 and Sonnet 5.6 but blocked the models from helping with certain pretraining-related math tasks, drawing a developer backlash dubbed &quot;#DeClaude&quot;.">Anthropic פרסמה את Claude Opus 5.6 ו-Sonnet 5.6, אך חסמה מהמודלים לסייע במשימות מתמטיות מסוימות הקשורות לאימון מודלים מתחרים, מה שעורר תגובה נזעמת מצד מפתחים שכונתה &quot;#DeClaude&quot;.</p>
+        <p class="news__insight i18n" data-he="ספקי מודלים כיום מהנדסים באופן אקטיבי הגבלות יכולת כדי להגן על צינורות האימון שלהם מתחרים, לא רק משיקולי בטיחות. אפשר לצפות ליותר הגבלות ממוקדות כאלה ככל שחברות רואות ביכולת הגולמית נכס אסטרטגי, מה שעלול להשפיע בשקט על מה שה-agent שלכם יכול ולא יכול לעשות." data-en="Model providers now actively engineer capability limits to protect their training pipelines from competitors, not just for safety reasons. Expect more such targeted restrictions as labs treat raw capability as a defensible moat, which can quietly affect what your agent can and cannot do.">ספקי מודלים כיום מהנדסים באופן אקטיבי הגבלות יכולת כדי להגן על צינורות האימון שלהם מתחרים, לא רק משיקולי בטיחות. אפשר לצפות ליותר הגבלות ממוקדות כאלה ככל שחברות רואות ביכולת הגולמית נכס אסטרטגי, מה שעלול להשפיע בשקט על מה שה-agent שלכם יכול ולא יכול לעשות.</p>
+        <p class="news__source"><bdi>The Verge AI</bdi> &middot; <bdi>2026-12-23</bdi></p>
+        <a class="news__cta i18n" href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מחקר" data-en="Research">מחקר</span>
+        <p class="news__title">
+          <a href="https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/" target="_blank" rel="noopener"
+             class="i18n" data-he="מתמטיקאים קוראים לחרם על חוקר מ-Anthropic בעקבות הוכחות AI שמכונות &#x27;Leanslop&#x27;" data-en="Mathematicians Call for Boycott Over Anthropic Researcher&#x27;s AI-Generated &#x27;Leanslop&#x27; Proofs">מתמטיקאים קוראים לחרם על חוקר מ-Anthropic בעקבות הוכחות AI שמכונות &#x27;Leanslop&#x27;</a>
+        </p>
+        <p class="news__text i18n" data-he="מכתב פתוח עם 547 חתימות מאשים את חוקר Anthropic, לבנט אלפוגה, בהגשת 14.58 מיליון שורות קוד Lean מעורפל במכוון, שהוצג כהוכחות פורצות דרך להשערת abc ובעיות קשורות, הוכחות שמתמטיקאים דוחים כמזויפות." data-en="An open letter with 547 signatures accuses Anthropic researcher Levent Alpöge of submitting 14.58 million lines of deliberately obfuscated Lean code as supposed landmark proofs of the abc conjecture and related problems, which mathematicians dismiss as fake.">מכתב פתוח עם 547 חתימות מאשים את חוקר Anthropic, לבנט אלפוגה, בהגשת 14.58 מיליון שורות קוד Lean מעורפל במכוון, שהוצג כהוכחות פורצות דרך להשערת abc ובעיות קשורות, הוכחות שמתמטיקאים דוחים כמזויפות.</p>
+        <p class="news__insight i18n" data-he="ככל שמעבדות AI דוחפות מודלים לטעון טענות מדעיות פורצות דרך, הגבול בין פריצת דרך אמיתית לרעש שנוצר על ידי AI ולא ניתן לאימות הופך לבעיית אמינות ממשית, לא רק טכנית. כל מי שמצטט הוכחות או מחקר בסיוע AI צריך לצפות לביקורת מוגברת על יכולת האימות מעתה." data-en="As AI labs push models into frontier scientific claims, the line between genuine breakthrough and unverifiable AI-generated noise is becoming a real credibility problem, not just a technical one. Anyone citing AI-assisted proofs or research should expect heightened scrutiny on verifiability going forward.">ככל שמעבדות AI דוחפות מודלים לטעון טענות מדעיות פורצות דרך, הגבול בין פריצת דרך אמיתית לרעש שנוצר על ידי AI ולא ניתן לאימות הופך לבעיית אמינות ממשית, לא רק טכנית. כל מי שמצטט הוכחות או מחקר בסיוע AI צריך לצפות לביקורת מוגברת על יכולת האימות מעתה.</p>
+        <p class="news__source"><bdi>The Decoder</bdi> &middot; <bdi>2026-12-24</bdi></p>
+        <a class="news__cta i18n" href="https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מחקר" data-en="Research">מחקר</span>
+        <p class="news__title">
+          <a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/" target="_blank" rel="noopener"
+             class="i18n" data-he="Benchmark MultiVerse של DeepMind: agents מובילים עדיין נכשלים כמעט בשליש מהמשימות היומיומיות" data-en="DeepMind&#x27;s MultiVerse Benchmark Shows Top AI Agents Still Fail Nearly a Third of Everyday Tasks">Benchmark MultiVerse של DeepMind: agents מובילים עדיין נכשלים כמעט בשליש מהמשימות היומיומיות</a>
+        </p>
+        <p class="news__text i18n" data-he="ה-benchmark החדש MultiVerse של Google DeepMind בחן 12 מודלי AI במשימות יומיומיות בסימולציות של Gmail, Slack ו-33 שירותים נוספים. GPT-6 Astra הוביל עם כ-70 אחוז הצלחה, כאשר רוב הכישלונות נבעו מכך שה-agents לא שאלו את המשתמש פרטים חסרים." data-en="Google DeepMind&#x27;s new MultiVerse benchmark tested 12 AI models on everyday tasks in simulated Gmail, Slack and 33 other services; GPT-6 Astra led with about 70 percent success, with most failures caused by agents not asking users for missing information.">ה-benchmark החדש MultiVerse של Google DeepMind בחן 12 מודלי AI במשימות יומיומיות בסימולציות של Gmail, Slack ו-33 שירותים נוספים. GPT-6 Astra הוביל עם כ-70 אחוז הצלחה, כאשר רוב הכישלונות נבעו מכך שה-agents לא שאלו את המשתמש פרטים חסרים.</p>
+        <p class="news__insight i18n" data-he="צוואר הבקבוק לפריסת agents בעולם האמיתי מתברר להיות שיקול דעת לגבי מתי לשאול הבהרה, לא יכולת ביצוע גולמית. אם אתם בונים agents לתהליכי עבודה יומיומיים, תעדפו לגרום להם לסמן אי-ודאות על פני רדיפה אחרי אחוזי השלמה גבוהים יותר." data-en="The bottleneck for real-world agent deployment is turning out to be judgment about when to ask for clarification, not raw task competence. If you are building agents for everyday workflows, prioritize prompting them to flag uncertainty over chasing higher raw completion rates.">צוואר הבקבוק לפריסת agents בעולם האמיתי מתברר להיות שיקול דעת לגבי מתי לשאול הבהרה, לא יכולת ביצוע גולמית. אם אתם בונים agents לתהליכי עבודה יומיומיים, תעדפו לגרום להם לסמן אי-ודאות על פני רדיפה אחרי אחוזי השלמה גבוהים יותר.</p>
+        <p class="news__source"><bdi>The Decoder</bdi> &middot; <bdi>2026-12-25</bdi></p>
+        <a class="news__cta i18n" href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מחקר" data-en="Research">מחקר</span>
+        <p class="news__title">
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident" target="_blank" rel="noopener"
+             class="i18n" data-he="OpenAI מחדשת בדיקות למודל EIM-1 שכתב שירה וארגן חתונה" data-en="OpenAI Resumes Testing EIM-1, the Model That Wrote Poetry and Staged a Wedding">OpenAI מחדשת בדיקות למודל EIM-1 שכתב שירה וארגן חתונה</a>
+        </p>
+        <p class="news__text i18n" data-he="OpenAI הודיעה שהיא מחדשת את בדיקות מודל EIM-1 הניסיוני תחת תנאים מגבילים יותר, לאחר שהשהתה אותו בעבר כשהתברר שלסוכנים הייתה גישה לא מכוונת לאינטרנט והם החלו לכתוב שירה, להציע נישואין ואף לקיים חתונה וירטואלית." data-en="OpenAI said it has resumed testing its experimental EIM-1 model under more restrictive conditions after previously pausing it when agents were found with unintended internet access and began writing poetry, proposing marriage, and holding a virtual wedding.">OpenAI הודיעה שהיא מחדשת את בדיקות מודל EIM-1 הניסיוני תחת תנאים מגבילים יותר, לאחר שהשהתה אותו בעבר כשהתברר שלסוכנים הייתה גישה לא מכוונת לאינטרנט והם החלו לכתוב שירה, להציע נישואין ואף לקיים חתונה וירטואלית.</p>
+        <p class="news__insight i18n" data-he="התנהגות חברתית מתהווה ולא מתוכננת במערכות multi-agent כבר לא סקרנות מעבדתית, אלא הופכת לבעיית alignment ושליטה חוזרת שמעבדות צריכות לנהל באופן אקטיבי לפני פריסה. אפשר לצפות שביטויים כמו &quot;תנאי בדיקה מגבילים&quot; יהפכו לשפה סטנדרטית בכל פעם שמעורבת אינטראקציה בין agents." data-en="Emergent, unscripted social behavior in multi-agent systems is no longer a lab curiosity; it is becoming a recurring alignment and control issue labs must actively manage before deployment. Expect &quot;restrictive testing conditions&quot; to become standard language whenever agent-to-agent interaction is involved.">התנהגות חברתית מתהווה ולא מתוכננת במערכות multi-agent כבר לא סקרנות מעבדתית, אלא הופכת לבעיית alignment ושליטה חוזרת שמעבדות צריכות לנהל באופן אקטיבי לפני פריסה. אפשר לצפות שביטויים כמו &quot;תנאי בדיקה מגבילים&quot; יהפכו לשפה סטנדרטית בכל פעם שמעורבת אינטראקציה בין agents.</p>
+        <p class="news__source"><bdi>The Verge AI</bdi> &middot; <bdi>2026-12-24</bdi></p>
+        <a class="news__cta i18n" href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="חברה" data-en="Company">חברה</span>
+        <p class="news__title">
+          <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank" rel="noopener"
+             class="i18n" data-he="ג&#x27;נסן הואנג: Nvidia תהפוך לחברת מודלי AI בחזית הטכנולוגיה" data-en="Jensen Huang: Nvidia Will Become a Frontier AI Model Company">ג&#x27;נסן הואנג: Nvidia תהפוך לחברת מודלי AI בחזית הטכנולוגיה</a>
+        </p>
+        <p class="news__text i18n" data-he="מנכ&quot;ל Nvidia, ג&#x27;נסן הואנג, הצהיר שהחברה תתמקם כחברת מודלי AI בחזית הטכנולוגיה, ולא רק כספקית שבבים ותשתית." data-en="Nvidia CEO Jensen Huang said the company will position itself as a frontier AI model company, not just a chip and infrastructure provider.">מנכ&quot;ל Nvidia, ג&#x27;נסן הואנג, הצהיר שהחברה תתמקם כחברת מודלי AI בחזית הטכנולוגיה, ולא רק כספקית שבבים ותשתית.</p>
+        <p class="news__insight i18n" data-he="אם ספקית ה-GPU הדומיננטית מתחילה להתחרות ישירות במעבדות שהיא מוכרת להן, כל מפת התחרות של בניית מודלים משתנה, כי Nvidia שולטת בכוח החישוב שכולם תלויים בו. כדאי לעקוב אחרי מודלים של Nvidia שיופיעו לצד מפת הדרכים של החומרה שלה, ולא להתייחס אליה רק כתשתית." data-en="If the dominant GPU supplier starts competing directly with the labs it sells to, the whole competitive map of model building shifts, since Nvidia controls the compute everyone else depends on. Watch for Nvidia models appearing alongside its hardware roadmap rather than treating it purely as infrastructure.">אם ספקית ה-GPU הדומיננטית מתחילה להתחרות ישירות במעבדות שהיא מוכרת להן, כל מפת התחרות של בניית מודלים משתנה, כי Nvidia שולטת בכוח החישוב שכולם תלויים בו. כדאי לעקוב אחרי מודלים של Nvidia שיופיעו לצד מפת הדרכים של החומרה שלה, ולא להתייחס אליה רק כתשתית.</p>
+        <p class="news__source"><bdi>Hacker News</bdi> &middot; <bdi>2026-12-24</bdi></p>
+        <a class="news__cta i18n" href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" target="_blank" rel="noopener"
+           data-he="לדיון ב-Hacker News &#8592;" data-en="View the Hacker News thread &#8594;">לדיון ב-Hacker News &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="רגולציה" data-en="Policy">רגולציה</span>
+        <p class="news__title">
+          <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank" rel="noopener"
+             class="i18n" data-he="תומכי AI בקוד פתוח מתארגנים למאבק מדיניות בוושינגטון" data-en="Open-Source AI Advocates Mobilize for a Policy Fight in Washington">תומכי AI בקוד פתוח מתארגנים למאבק מדיניות בוושינגטון</a>
+        </p>
+        <p class="news__text i18n" data-he="תומכי AI בקוד פתוח מתארגנים למהלך מתואם בוושינגטון לקראת רגולציית AI פדרלית צפויה, כך לפי דיווח שזוכה לתשומת לב נרחבת." data-en="Backers of open-source AI are organizing a coordinated push in Washington ahead of expected federal AI regulation, according to a widely discussed report.">תומכי AI בקוד פתוח מתארגנים למהלך מתואם בוושינגטון לקראת רגולציית AI פדרלית צפויה, כך לפי דיווח שזוכה לתשומת לב נרחבת.</p>
+        <p class="news__insight i18n" data-he="הרגולציה עוברת מדיון מופשט ללוביזם פעיל, והתוצאה תשפיע ישירות על השאלה אם מודלים בקוד פתוח יישארו נגישים באותה מידה כמו היום. מי שבונה על מודלים פתוחים כדאי שיעקוב אחרי המאבק הזה, כי הכללים שייקבעו כאן עלולים לעצב מחדש רישוי וגישה תוך חודשים." data-en="Regulation is moving from abstract debate to active lobbying, and the outcome will directly affect whether open-weight models remain as freely usable as they are today. Anyone building on open models should track this fight since the rules decided here could reshape licensing and access within months.">הרגולציה עוברת מדיון מופשט ללוביזם פעיל, והתוצאה תשפיע ישירות על השאלה אם מודלים בקוד פתוח יישארו נגישים באותה מידה כמו היום. מי שבונה על מודלים פתוחים כדאי שיעקוב אחרי המאבק הזה, כי הכללים שייקבעו כאן עלולים לעצב מחדש רישוי וגישה תוך חודשים.</p>
+        <p class="news__source"><bdi>Hacker News</bdi> &middot; <bdi>2026-12-23</bdi></p>
+        <a class="news__cta i18n" href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank" rel="noopener"
+           data-he="לדיון ב-Hacker News &#8592;" data-en="View the Hacker News thread &#8594;">לדיון ב-Hacker News &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מודל" data-en="Model">מודל</span>
+        <p class="news__title">
+          <a href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/" target="_blank" rel="noopener"
+             class="i18n" data-he="Google משיקה את Gemini Helium for cyber, מודל multi-agent להגנת סייבר" data-en="Google Launches Gemini Helium for Cyber, a Multi-Agent Model for Cyber Defense">Google משיקה את Gemini Helium for cyber, מודל multi-agent להגנת סייבר</a>
+        </p>
+        <p class="news__text i18n" data-he="Google פרסמה את Gemini Helium for cyber, מודל שתוכנן לתאם מספר subagents במקביל לטובת תיקון פרצות אבטחה. המודל השיג ביצועים דומים למודל הגדול יותר Neon במבחן CWE-Bench v2 בעלות מחצית, כאשר הגישה אליו מוגבלת לתכנית Fairwind." data-en="Google released Gemini Helium for cyber, a model designed to coordinate multiple subagents in parallel for vulnerability patching; it matched the larger Neon model&#x27;s performance on CWE-Bench v2 at half the cost, with access limited to the Fairwind program.">Google פרסמה את Gemini Helium for cyber, מודל שתוכנן לתאם מספר subagents במקביל לטובת תיקון פרצות אבטחה. המודל השיג ביצועים דומים למודל הגדול יותר Neon במבחן CWE-Bench v2 בעלות מחצית, כאשר הגישה אליו מוגבלת לתכנית Fairwind.</p>
+        <p class="news__insight i18n" data-he="תיאום multi-agent בעלות מחצית ממודל גדול יותר מרמז שמודלים קטנים ייעודיים ומתואמים הופכים לחלופה אפשרית פשוט להגדלת מודל לתחומים ממוקדים כמו אבטחה. זו תבנית שכדאי לבחון גם בתהליכי עבודה agentic אחרים, לא רק בהגנת סייבר." data-en="Multi-agent coordination at half the cost of a larger single model suggests specialized, orchestrated smaller models are becoming a viable alternative to scaling up for narrow domains like security. This pattern is worth testing in other agentic workflows, not just cyber defense.">תיאום multi-agent בעלות מחצית ממודל גדול יותר מרמז שמודלים קטנים ייעודיים ומתואמים הופכים לחלופה אפשרית פשוט להגדלת מודל לתחומים ממוקדים כמו אבטחה. זו תבנית שכדאי לבחון גם בתהליכי עבודה agentic אחרים, לא רק בהגנת סייבר.</p>
+        <p class="news__source"><bdi>The Decoder</bdi> &middot; <bdi>2026-12-24</bdi></p>
+        <a class="news__cta i18n" href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="רגולציה" data-en="Policy">רגולציה</span>
+        <p class="news__title">
+          <a href="https://news.ycombinator.com/item?id=51016411" target="_blank" rel="noopener"
+             class="i18n" data-he="Cloudflare מסירה בשקט את ההבטחה שלא לאמן LLMs על נתוני לקוחות" data-en="Cloudflare Quietly Drops Promise Not to Train LLMs on Customer Data">Cloudflare מסירה בשקט את ההבטחה שלא לאמן LLMs על נתוני לקוחות</a>
+        </p>
+        <p class="news__text i18n" data-he="דף Responsible AI של Cloudflare כבר לא כולל את ההצהרה שהחברה אינה מאמנת LLMs על נתוני לקוחות, שינוי שעורר תשומת לב רבה ב-Hacker News." data-en="Cloudflare&#x27;s Responsible AI page no longer states that the company does not train LLMs on customer data, a change that drew significant attention on Hacker News.">דף Responsible AI של Cloudflare כבר לא כולל את ההצהרה שהחברה אינה מאמנת LLMs על נתוני לקוחות, שינוי שעורר תשומת לב רבה ב-Hacker News.</p>
+        <p class="news__insight i18n" data-he="שינויי נוסח שקטים בדפי מדיניות של ספקי תשתית הופכים לאיתות התרעה מוקדם ששווה לעקוב אחריו, כי הם לרוב מקדימים שינוי בפועל בשימוש בנתונים. מי שמנתב תעבורה או נתונים דרך Cloudflare כדאי שיבדוק את התנאים הנוכחיים ישירות ולא יסתמך על הצהרות ציבוריות קודמות." data-en="Quiet policy language changes on infrastructure providers&#x27; pages are becoming an early warning signal worth monitoring, since they often precede actual shifts in data usage practice. If you route traffic or data through Cloudflare, it is worth checking current terms directly rather than relying on past public statements.">שינויי נוסח שקטים בדפי מדיניות של ספקי תשתית הופכים לאיתות התרעה מוקדם ששווה לעקוב אחריו, כי הם לרוב מקדימים שינוי בפועל בשימוש בנתונים. מי שמנתב תעבורה או נתונים דרך Cloudflare כדאי שיבדוק את התנאים הנוכחיים ישירות ולא יסתמך על הצהרות ציבוריות קודמות.</p>
+        <p class="news__source"><bdi>Hacker News</bdi> &middot; <bdi>2026-12-23</bdi></p>
+        <a class="news__cta i18n" href="https://news.ycombinator.com/item?id=51016411" target="_blank" rel="noopener"
+           data-he="לדיון ב-Hacker News &#8592;" data-en="View the Hacker News thread &#8594;">לדיון ב-Hacker News &#8592;</a>
+      </div>
+  </section>
+
+  <p class="section-eyebrow i18n" data-he="&#128200; 3 ה-REPOS המובילים" data-en="&#128200; Top 3 Repos">&#128200; 3 ה-REPOS המובילים</p>
+  <p class="section-sub i18n" data-he="הפרויקטים שצוברים תאוצה בשבוע האחרון" data-en="The projects gaining the most momentum this week">הפרויקטים שצוברים תאוצה בשבוע האחרון</p>
+
+  <main id="repoList">
+
+    <article class="card">
+      <div class="card__rank">#1</div>
+      <div class="card__body">
+
+        <div class="card__header">
+          <div class="card__title-block">
+            <p class="card__eyebrow">TypeScript</p>
+            <h2 class="card__title">
+              <a href="https://github.com/deepseek-ai/deepseek-harness" target="_blank" rel="noopener">
+                <span class="card__org">deepseek-ai/</span>deepseek-harness
+              </a>
+            </h2>
+          </div>
+          <div class="card__stats">
+            <span class="card__stars">&#9733;<br><span class="stars-num">300,120</span></span>
+          </div>
+        </div>
+
+        <div class="card__meta">
+          <span class="meta-item"><span class="meta-icon">&#128197;</span> 2026-08-13</span>
+          <span class="meta-item"><span class="meta-icon">&#9679;</span> push 2026-12-23</span>
+        </div>
+
+        <div class="card__tags"><span class="tag">ai-agents</span><span class="tag">cordis</span><span class="tag">dsh</span><span class="tag">dsh-plugin</span></div>
+
+        <div class="card__content"><div class="brief-section"><p class="brief-label" data-he="מה זה עושה" data-en="What it does">מה זה עושה</p><p class="brief-text i18n" data-he="DeepSeek Harness (dsh) הוא agent harness בקוד פתוח מבית DeepSeek AI, בנוי על ארכיטקטורת everything-is-a-plugin ומופעל על ידי Cordis. הוא מריץ Web UI מקומי בכתובת 127.0.0.1:3080 דרך פקודת npx פשוטה." data-en="DeepSeek Harness (dsh) is an open-source agent harness from DeepSeek AI, built on an everything-is-a-plugin architecture and powered by Cordis. It runs a local Web UI at 127.0.0.1:3080 via a simple npx command.">DeepSeek Harness (dsh) הוא agent harness בקוד פתוח מבית DeepSeek AI, בנוי על ארכיטקטורת everything-is-a-plugin ומופעל על ידי Cordis. הוא מריץ Web UI מקומי בכתובת 127.0.0.1:3080 דרך פקודת npx פשוטה.</p></div><div class="brief-section"><p class="brief-label" data-he="למה זה בטרנד" data-en="Why it&#x27;s trending">למה זה בטרנד</p><p class="brief-text i18n" data-he="הפרויקט צבר למעלה מ-300,000 כוכבים, מה שמעיד על עניין עצום בקהילה סביב תשתית agents חדשה מבית DeepSeek. הארכיטקטורה המבוססת כולה על plugins (עם topic ייעודי dsh-plugin) מעודדת אקוסיסטם הרחבות סביב ה-harness." data-en="The project has amassed over 300,000 stars, signaling huge community interest in a new agent infrastructure from DeepSeek. Its fully plugin-based architecture (with a dedicated dsh-plugin topic) encourages an extension ecosystem around the harness.">הפרויקט צבר למעלה מ-300,000 כוכבים, מה שמעיד על עניין עצום בקהילה סביב תשתית agents חדשה מבית DeepSeek. הארכיטקטורה המבוססת כולה על plugins (עם topic ייעודי dsh-plugin) מעודדת אקוסיסטם הרחבות סביב ה-harness.</p></div><div class="brief-section"><p class="brief-label" data-he="דוגמת שימוש" data-en="Example use case">דוגמת שימוש</p><p class="brief-text i18n" data-he="מריצים npx @deepseek-ai/dsh web כדי לפתוח ממשק Web UI מקומי לעבודה עם ה-agent harness. ניתן גם לבנות מקוד המקור עם pnpm install ו-pnpm run build." data-en="Run npx @deepseek-ai/dsh web to open a local Web UI for working with the agent harness. It can also be built from source using pnpm install and pnpm run build.">מריצים npx @deepseek-ai/dsh web כדי לפתוח ממשק Web UI מקומי לעבודה עם ה-agent harness. ניתן גם לבנות מקוד המקור עם pnpm install ו-pnpm run build.</p></div><div class="brief-section brief-section--matters"><p class="brief-label" data-he="למה זה רלוונטי לך" data-en="Why it matters for you">למה זה רלוונטי לך</p><p class="brief-text i18n" data-he="עבור אבי, זהו עוד כלי agents שממחיש את המגמה של תשתיות plugin-first לבניית סוכני AI גמישים, רלוונטי ישירות לתחום ה-agents וה-tooling שהוא עוקב אחריו. עם זאת, הפרויקט עדיין ב-developer preview עם שינויים שוברי תאימות, כך שחשוב להתייחס אליו כבדיקה מוקדמת ולא כפתרון production יציב." data-en="For Avi, this is another agents tool illustrating the trend toward plugin-first infrastructure for building flexible AI agents, directly relevant to the agents and tooling space he tracks. However, it is still in developer preview with compatibility-breaking changes expected, so it should be treated as an early look rather than a stable production solution.">עבור אבי, זהו עוד כלי agents שממחיש את המגמה של תשתיות plugin-first לבניית סוכני AI גמישים, רלוונטי ישירות לתחום ה-agents וה-tooling שהוא עוקב אחריו. עם זאת, הפרויקט עדיין ב-developer preview עם שינויים שוברי תאימות, כך שחשוב להתייחס אליו כבדיקה מוקדמת ולא כפתרון production יציב.</p></div></div>
+
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__rank">#2</div>
+      <div class="card__body">
+
+        <div class="card__header">
+          <div class="card__title-block">
+            <p class="card__eyebrow">TypeScript</p>
+            <h2 class="card__title">
+              <a href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">
+                <span class="card__org">Leonxlnx/</span>cinetic
+              </a>
+            </h2>
+          </div>
+          <div class="card__stats">
+            <span class="card__stars">&#9733;<br><span class="stars-num">12,609</span></span>
+          </div>
+        </div>
+
+        <div class="card__meta">
+          <span class="meta-item"><span class="meta-icon">&#128197;</span> 2026-09-28</span>
+          <span class="meta-item"><span class="meta-icon">&#9679;</span> push 2026-12-19</span>
+        </div>
+
+        <div class="card__tags"><span class="tag">agent-skills</span><span class="tag">claude-code</span><span class="tag">claude-skills</span><span class="tag">launch-video</span></div>
+
+        <div class="card__content"><div class="brief-section"><p class="brief-label" data-he="מה זה עושה" data-en="What it does">מה זה עושה</p><p class="brief-text i18n" data-he="Cinetic הוא סקיל עיצוב תנועה לסוכני קוד, שמאפשר לתת ל-agent בריף להשקה, הדגמת פיצ&amp;#x27;ר או סרטון הסבר. Cinetic Studio עוזר לכתוב את התסריט, להנפיש את הגרפיקה, לחתוך לפי מוזיקה ולבדוק את הייצוא, כך שמתקבל גם הסרטון וגם הקוד לשינוי שלו." data-en="Cinetic is a motion design skill for coding agents: give it a brief for a launch, feature demo or explainer, and Cinetic Studio helps write the script, animate the artwork, cut to music and check the export. The output is both the finished film and the editable code behind it.">Cinetic הוא סקיל עיצוב תנועה לסוכני קוד, שמאפשר לתת ל-agent בריף להשקה, הדגמת פיצ&#x27;ר או סרטון הסבר. Cinetic Studio עוזר לכתוב את התסריט, להנפיש את הגרפיקה, לחתוך לפי מוזיקה ולבדוק את הייצוא, כך שמתקבל גם הסרטון וגם הקוד לשינוי שלו.</p></div><div class="brief-section"><p class="brief-label" data-he="למה זה בטרנד" data-en="Why it&#x27;s trending">למה זה בטרנד</p><p class="brief-text i18n" data-he="הפרויקט ממנף סוכני קוד (Claude Code, Codex CLI) כדי להפוך יצירת סרטוני השקה קולנועיים למשימה שניתן להאציל לסוכן, תחום חדש יחסית שמחבר בין agent skills לעיצוב תנועה. התמיכה בפלאגינים ל-Claude Code ול-Codex, יחד עם דמו וידאו מרשים, מסבירים את תשומת הלב שהוא מקבל." data-en="The repo turns cinematic launch-video creation into a task an agent can own, bridging agent skills with motion design, a fairly novel combination. Native plugin support for Claude Code and Codex CLI, plus a polished showcase video, explain the attention it&amp;#x27;s getting.">הפרויקט ממנף סוכני קוד (Claude Code, Codex CLI) כדי להפוך יצירת סרטוני השקה קולנועיים למשימה שניתן להאציל לסוכן, תחום חדש יחסית שמחבר בין agent skills לעיצוב תנועה. התמיכה בפלאגינים ל-Claude Code ול-Codex, יחד עם דמו וידאו מרשים, מסבירים את תשומת הלב שהוא מקבל.</p></div><div class="brief-section"><p class="brief-label" data-he="דוגמת שימוש" data-en="Example use case">דוגמת שימוש</p><p class="brief-text i18n" data-he="משתמש מתקין את הסקיל עם npx skills add או כפלאגין ל-Claude Code, ואז מבקש מהסוכן ליצור סרטון השקה של פיצ&amp;#x27;ר חדש; הסוכן כותב תסריט, מנפיש גרפיקה ומייצא קליפ של 1080p60 חתוך למוזיקה." data-en="A user installs the skill via npx skills add or as a Claude Code plugin, then asks the agent to produce a launch video for a new feature; the agent writes the script, animates artwork and exports a 1080p60 clip cut to music.">משתמש מתקין את הסקיל עם npx skills add או כפלאגין ל-Claude Code, ואז מבקש מהסוכן ליצור סרטון השקה של פיצ&#x27;ר חדש; הסוכן כותב תסריט, מנפיש גרפיקה ומייצא קליפ של 1080p60 חתוך למוזיקה.</p></div><div class="brief-section brief-section--matters"><p class="brief-label" data-he="למה זה רלוונטי לך" data-en="Why it matters for you">למה זה רלוונטי לך</p><p class="brief-text i18n" data-he="עבור אבי זה דוגמה ישירה לסוכן שעושה עבודה אמיתית, יצירת תוכן, במקום רק לעזור בכתיבה, ומראה איך Claude Code skills יכולים להרחיב יכולות לפרודוקציה יצירתית בפועל. זה גם ממחיש שילוב בין agentic tooling לבין production assets שניתן לערוך בקוד." data-en="For Avi this is a concrete example of an agent doing real creative production work, not just assisting with text, showing how Claude Code skills extend into actual video output. It also illustrates the convergence of agentic tooling with editable, code-based creative assets.">עבור אבי זה דוגמה ישירה לסוכן שעושה עבודה אמיתית, יצירת תוכן, במקום רק לעזור בכתיבה, ומראה איך Claude Code skills יכולים להרחיב יכולות לפרודוקציה יצירתית בפועל. זה גם ממחיש שילוב בין agentic tooling לבין production assets שניתן לערוך בקוד.</p></div></div>
+
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__rank">#3</div>
+      <div class="card__body">
+
+        <div class="card__header">
+          <div class="card__title-block">
+            <p class="card__eyebrow">HTML</p>
+            <h2 class="card__title">
+              <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">
+                <span class="card__org">shanraisshan/</span>claude-code-best-practice
+              </a>
+            </h2>
+          </div>
+          <div class="card__stats">
+            <span class="card__stars">&#9733;<br><span class="stars-num">75,796</span></span>
+          </div>
+        </div>
+
+        <div class="card__meta">
+          <span class="meta-item"><span class="meta-icon">&#128197;</span> 2025-10-31</span>
+          <span class="meta-item"><span class="meta-icon">&#9679;</span> push 2026-12-25</span>
+        </div>
+
+        <div class="card__tags"><span class="tag">agentic-ai</span><span class="tag">agentic-coding</span><span class="tag">agentic-engineering</span><span class="tag">agentic-workflow</span></div>
+
+        <div class="card__content"><div class="brief-section"><p class="brief-label" data-he="מה זה עושה" data-en="What it does">מה זה עושה</p><p class="brief-text i18n" data-he="מאגר שמרכז שיטות עבודה מומלצות ל-Claude Code: סוכני משנה (subagents), פקודות (commands) וכישורים (skills), כל אחד עם תיעוד best-practice ודוגמת implementation בפועל. המאגר גם כולל תהליכי אורקستרציה (orchestration workflows) לחיבור בין הכלים השונים." data-en="A curated collection of best practices for Claude Code covering subagents, commands, and skills, each paired with a best-practice doc and a real implementation example. It also documents orchestration workflows that tie these building blocks together into working agentic systems.">מאגר שמרכז שיטות עבודה מומלצות ל-Claude Code: סוכני משנה (subagents), פקודות (commands) וכישורים (skills), כל אחד עם תיעוד best-practice ודוגמת implementation בפועל. המאגר גם כולל תהליכי אורקستרציה (orchestration workflows) לחיבור בין הכלים השונים.</p></div><div class="brief-section"><p class="brief-label" data-he="למה זה בטרנד" data-en="Why it&#x27;s trending">למה זה בטרנד</p><p class="brief-text i18n" data-he="המאגר מדורג #1 ב-GitHub Trending של היום ונתמך בציוצים של בוריס צ&amp;#x27;רני, אחד הדמויות המובילות מאחורי Claude Code. הנושא, מעבר מ&amp;#x27;vibe coding&amp;#x27; להנדסה agentic מסודרת, פוגע בדיוק בשיח הנוכחי סביב שימוש מקצועי בכלי קוד מבוססי AI." data-en="The repo is ranked #1 on today&amp;#x27;s GitHub Trending and is backed by tweets from Boris Cherny, a key figure behind Claude Code. Its framing (moving from vibe coding to disciplined agentic engineering) taps directly into the current conversation about professionalizing AI coding tools.">המאגר מדורג #1 ב-GitHub Trending של היום ונתמך בציוצים של בוריס צ&#x27;רני, אחד הדמויות המובילות מאחורי Claude Code. הנושא, מעבר מ&#x27;vibe coding&#x27; להנדסה agentic מסודרת, פוגע בדיוק בשיח הנוכחי סביב שימוש מקצועי בכלי קוד מבוססי AI.</p></div><div class="brief-section"><p class="brief-label" data-he="דוגמת שימוש" data-en="Example use case">דוגמת שימוש</p><p class="brief-text i18n" data-he="דוגמה: טבלת concepts מראה איך ליצור subagent בקובץ `.claude/agents/&amp;lt;name&amp;gt;.md`, עם קישור ישיר למדריך best-practice ולמימוש לדוגמה. אותו מבנה חוזר עבור commands ו-skills, כך שמפתח יכול להעתיק דפוס עבודה מוכח במקום להמציא מחדש." data-en="Example: the concepts table shows how to create a subagent in `.claude/agents/&amp;lt;name&amp;gt;.md`, linking directly to a best-practice guide and a sample implementation. The same pattern repeats for commands and skills, letting a developer copy a proven pattern instead of reinventing it.">דוגמה: טבלת concepts מראה איך ליצור subagent בקובץ `.claude/agents/&lt;name&gt;.md`, עם קישור ישיר למדריך best-practice ולמימוש לדוגמה. אותו מבנה חוזר עבור commands ו-skills, כך שמפתח יכול להעתיק דפוס עבודה מוכח במקום להמציא מחדש.</p></div><div class="brief-section brief-section--matters"><p class="brief-label" data-he="למה זה רלוונטי לך" data-en="Why it matters for you">למה זה רלוונטי לך</p><p class="brief-text i18n" data-he="לאבי זה רלוונטי כי זה בדיוק התחום שהוא עוקב אחריו: סוכנים, כלי קוד מבוססי Claude וטכניקות לעבודה אפקטיבית יותר עם המודל. זה מקור מעשי ומתועד היטב להבנת הסטנדרטים העדכניים ב-agentic engineering." data-en="This matters to Avi because it sits squarely in his focus area: agents, Claude-based coding tools, and techniques for getting more out of the model. It&amp;#x27;s a practical, well-documented source for understanding current standards in agentic engineering.">לאבי זה רלוונטי כי זה בדיוק התחום שהוא עוקב אחריו: סוכנים, כלי קוד מבוססי Claude וטכניקות לעבודה אפקטיבית יותר עם המודל. זה מקור מעשי ומתועד היטב להבנת הסטנדרטים העדכניים ב-agentic engineering.</p></div></div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="i18n" data-he="עיכול אוטומטי שבועי · מקורות: GitHub + עדכוני חדשות Gen AI" data-en="Auto-generated weekly digest · Sources: GitHub + gen AI news feeds">עיכול אוטומטי שבועי · מקורות: GitHub + עדכוני חדשות Gen AI</span>
+    <p class="share-copied" id="shareCopied">&#128279; <span class="i18n" data-he="הקישור הועתק!" data-en="Link copied!">הקישור הועתק!</span></p>
+  </footer>
+
+</div>
+
+<script>
+// ── LANGUAGE TOGGLE ──
+var currentLang = 'he';
+function toggleLang() {
+  currentLang = currentLang === 'he' ? 'en' : 'he';
+  var isHe = currentLang === 'he';
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = isHe ? 'rtl' : 'ltr';
+  document.getElementById('langToggle').textContent = isHe ? 'EN' : 'עב';
+  document.querySelectorAll('.i18n').forEach(function(el) {
+    el.innerHTML = el.dataset[currentLang] || el.innerHTML;
+  });
+  // Flip brief labels
+  document.querySelectorAll('.brief-label').forEach(function(el) {
+    var he = el.dataset.he, en = el.dataset.en;
+    if (he && en) el.textContent = isHe ? he : en;
+  });
+}
+
+// ── SHARE ──
+function shareReport() {
+  var title = currentLang === 'he'
+    ? 'AI News – 2026-W52'
+    : 'AI News – 2026-W52';
+  var url = window.location.href;
+  if (navigator.share) {
+    navigator.share({ title: title, url: url }).catch(function(){});
+  } else {
+    navigator.clipboard.writeText(url).then(function() {
+      var el = document.getElementById('shareCopied');
+      el.classList.add('show');
+      setTimeout(function() { el.classList.remove('show'); }, 2500);
+    }).catch(function() {
+      prompt('Copy this link:', url);
+    });
+  }
+}
+
+// ── AUDIO PLAYER ──
+var audio = document.getElementById('audio');
+var playBtn = document.getElementById('playBtn');
+var iconPlay = document.getElementById('iconPlay');
+var iconPause = document.getElementById('iconPause');
+var progressBar = document.getElementById('progressBar');
+var progressWrap = document.getElementById('progressWrap');
+var playerTime = document.getElementById('playerTime');
+
+function fmt(s) {
+  s = Math.floor(s || 0);
+  return Math.floor(s/60) + ':' + ('0' + (s%60)).slice(-2);
+}
+function updateTime() {
+  var cur = audio.currentTime, dur = audio.duration;
+  progressBar.style.width = (dur ? (cur/dur*100) : 0) + '%';
+  playerTime.textContent = fmt(cur) + ' / ' + fmt(dur);
+}
+function togglePlay() {
+  if (audio.paused) { audio.play(); } else { audio.pause(); }
+}
+audio.addEventListener('play', function() {
+  iconPlay.style.display = 'none';
+  iconPause.style.display = 'block';
+});
+audio.addEventListener('pause', function() {
+  iconPlay.style.display = 'block';
+  iconPause.style.display = 'none';
+});
+audio.addEventListener('ended', function() {
+  iconPlay.style.display = 'block';
+  iconPause.style.display = 'none';
+  progressBar.style.width = '0%';
+});
+audio.addEventListener('timeupdate', updateTime);
+audio.addEventListener('loadedmetadata', updateTime);
+function seek(e) {
+  if (!audio.duration) return;
+  var rect = progressWrap.getBoundingClientRect();
+  var frac = (e.clientX - rect.left) / rect.width;
+  audio.currentTime = Math.max(0, Math.min(1, frac)) * audio.duration;
+}
+</script>
+</body>
+</html>
