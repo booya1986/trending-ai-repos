@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b1b1b">
+<title>AI News 2026-W53</title>
+<meta name="description" content="ה-repos והחדשות הבולטים בעולם ה-AI השבוע. פותח ב: pingdotgg/t3code">
+<link rel="canonical" href="https://booya1986.github.io/trending-ai-repos/reports/2026-W53/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI News">
+<meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W53/">
+<meta property="og:title" content="AI News — 2026-W53">
+<meta property="og:description" content="ה-repos והחדשות הבולטים בעולם ה-AI השבוע. פותח ב: pingdotgg/t3code">
+<meta property="og:image" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W53/og.png">
+<meta property="og:image:secure_url" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W53/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI News — 2026-W53">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI News — 2026-W53">
+<meta name="twitter:description" content="ה-repos והחדשות הבולטים בעולם ה-AI השבוע. פותח ב: pingdotgg/t3code">
+<meta name="twitter:image" content="https://booya1986.github.io/trending-ai-repos/reports/2026-W53/og.png">
+
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;&gt;&lt;text y=&quot;.9em&quot; font-size=&quot;90&quot;&gt;&#128293;&lt;/text&gt;&lt;/svg&gt;">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1b1b1b;
+    --bg-elevated: #232323;
+    --fg: #c5c1b9;
+    --fg-strong: #dcdad5;
+    --fg-muted: #a09d96;
+    --fg-subtle: #96928c;
+    --accent: #22c55e;
+    --accent-glow: rgba(34,197,94,0.6);
+    --accent-soft: rgba(34,197,94,0.12);
+    --accent-softer: rgba(34,197,94,0.04);
+    --accent-border: rgba(34,197,94,0.12);
+    --accent-border-hover: rgba(34,197,94,0.3);
+    --shadow-glow-md: 0 0 15px rgba(34,197,94,0.3), 0 0 40px rgba(34,197,94,0.1);
+    --text-glow: 0 0 8px rgba(34,197,94,0.6), 0 0 20px rgba(34,197,94,0.3);
+    --font-sans: 'Noto Sans Hebrew', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-pill: 999px;
+    --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+    --transition-fast: 0.15s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-size: clamp(1rem, 2vw, 1.0625rem);
+    line-height: 1.7;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* ── GRID BACKGROUND ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(34,197,94,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(34,197,94,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 100%);
+  }
+
+  .wrap {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px 80px;
+  }
+
+  /* ── TOP BAR ── */
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 10px;
+  }
+  .lang-btn, .share-btn {
+    background: var(--accent-softer);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-pill);
+    color: var(--accent);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    padding: 7px 16px;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .lang-btn:hover, .share-btn:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent-glow);
+  }
+  .share-btn svg { width: 16px; height: 16px; stroke: var(--accent); }
+  .share-btn.copied { background: var(--accent-soft); }
+  .share-copied {
+    font-size: 0.72rem;
+    color: var(--accent);
+    margin-top: 4px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .share-copied.show { opacity: 1; }
+
+  /* ── HEADER ── */
+  .site-header { margin-bottom: 24px; }
+  .header-eyebrow {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 6px;
+  }
+  .header-title {
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-weight: 700;
+    color: var(--fg-strong);
+    line-height: 1.3;
+    text-shadow: 0 0 30px rgba(34,197,94,0.1);
+    margin-bottom: 4px;
+  }
+  .header-sub {
+    font-size: 0.875rem;
+    color: var(--fg-muted);
+    font-weight: 300;
+  }
+
+  /* ── CUSTOM AUDIO PLAYER ── */
+  .player {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(27,27,27,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--accent-border);
+    padding: 12px 16px;
+    margin: 0 -16px 24px;
+  }
+  .player audio { display: none; }
+
+  .player-ui {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .player-btn {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+    box-shadow: 0 0 12px rgba(34,197,94,0.4);
+  }
+  .player-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(34,197,94,0.6);
+  }
+  .player-btn svg { width: 18px; height: 18px; fill: #0a1a0f; }
+
+  .player-center { flex: 1; min-width: 0; }
+  .player-track {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--fg-strong);
+    margin-bottom: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .player-progress-wrap {
+    position: relative;
+    height: 4px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 2px;
+    cursor: pointer;
+    overflow: hidden;
+  }
+  .player-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    border-radius: 2px;
+    box-shadow: 0 0 6px var(--accent-glow);
+    transition: width 0.1s linear;
+    pointer-events: none;
+  }
+  .player-progress-wrap:hover .player-progress-bar {
+    box-shadow: 0 0 12px var(--accent-glow);
+  }
+
+  .player-time {
+    font-size: 0.72rem;
+    color: var(--fg-subtle);
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+    min-width: 70px;
+    text-align: center;
+  }
+
+  .player-hint {
+    font-size: 0.72rem;
+    color: var(--fg-subtle);
+    margin-top: 7px;
+    letter-spacing: 0.3px;
+  }
+
+  /* ── RUN NOTES ── */
+  .run-notes {
+    background: var(--accent-softer);
+    border: 1px solid var(--accent-border);
+    border-right: 3px solid var(--accent);
+    border-radius: var(--radius-md) 0 0 var(--radius-md);
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    font-size: 0.875rem;
+    color: var(--fg-strong);
+  }
+  [dir="ltr"] .run-notes {
+    border-right: 1px solid var(--accent-border);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  }
+  .run-notes ul { padding-right: 20px; margin-top: 6px; }
+  [dir="ltr"] .run-notes ul { padding-right: 0; padding-left: 20px; }
+
+  /* ── CARDS ── */
+  .card {
+    position: relative;
+    background: var(--accent-softer);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-lg);
+    margin-bottom: 16px;
+    transition: border-color var(--transition), background var(--transition), box-shadow var(--transition);
+  }
+  .card:hover {
+    border-color: var(--accent-border-hover);
+    background: rgba(34,197,94,0.07);
+    box-shadow: var(--shadow-glow-md), 0 12px 32px rgba(0,0,0,0.25);
+  }
+
+  .card__rank {
+    position: absolute;
+    top: -1px;
+    right: 20px;
+    background: var(--accent);
+    color: #0a1a0f;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 3px 10px;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  }
+  [dir="ltr"] .card__rank { right: auto; left: 20px; }
+
+  .card__body { padding: 28px 20px 20px; }
+
+  /* card header: title block + star stat */
+  .card__header {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .card__title-block { flex: 1; min-width: 0; }
+  .card__eyebrow {
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .card__title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .card__title a {
+    color: var(--fg-strong);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+    word-break: break-word;
+  }
+  .card__title a:hover { color: var(--accent); }
+  .card__org {
+    color: var(--fg-muted);
+    font-weight: 400;
+  }
+
+  .card__stats {
+    flex-shrink: 0;
+    text-align: center;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-md);
+    padding: 8px 12px;
+    min-width: 56px;
+  }
+  .card__stars {
+    color: #f0c674;
+    font-size: 1.1rem;
+    line-height: 1;
+  }
+  .stars-num {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--fg-strong);
+    margin-top: 2px;
+  }
+
+  .card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    margin-bottom: 10px;
+  }
+  .meta-icon { opacity: 0.5; }
+
+  .card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: var(--radius-pill);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    transition: all var(--transition-fast);
+  }
+  .tag:hover {
+    background: rgba(34,197,94,0.16);
+    border-color: var(--accent);
+    box-shadow: 0 0 10px var(--accent-glow);
+  }
+
+  /* ── BRIEF SECTIONS ── */
+  .card__content { display: flex; flex-direction: column; gap: 0; }
+
+  .brief-section {
+    padding: 10px 0;
+    border-top: 1px solid var(--accent-border);
+  }
+  .brief-section:first-child { border-top: none; padding-top: 0; }
+
+  .brief-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .brief-text {
+    font-size: 0.9375rem;
+    color: var(--fg-muted);
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* "Why it matters" gets a highlight treatment */
+  .brief-section--matters {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-md);
+    padding: 10px 14px;
+    margin-top: 8px;
+  }
+  .brief-section--matters .brief-label { margin-bottom: 3px; }
+  .brief-section--matters .brief-text {
+    color: var(--fg-strong);
+    font-weight: 400;
+  }
+
+  .desc { font-size: 0.9375rem; color: var(--fg-muted); font-weight: 300; line-height: 1.7; }
+  .label { color: var(--accent); font-weight: 600; }
+
+  /* ── FOOTER ── */
+  .site-footer {
+    margin-top: 40px;
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    text-align: center;
+    border-top: 1px solid var(--accent-border);
+    padding-top: 20px;
+  }
+  a { color: var(--accent); }
+
+  /* ── NEWS ── */
+  .news {
+    margin-bottom: 32px;
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-lg);
+    background: var(--accent-softer);
+    padding: 20px 18px 8px;
+  }
+  .news__eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .news__sub {
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    margin-bottom: 16px;
+  }
+  .news__item {
+    padding: 14px 0;
+    border-top: 1px solid var(--accent-border);
+  }
+  .news__item:first-of-type { border-top: none; padding-top: 0; }
+  .news__tag {
+    display: inline-block;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: var(--radius-pill);
+    padding: 2px 10px;
+    margin-bottom: 6px;
+  }
+  .news__title {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.45;
+    margin-bottom: 6px;
+  }
+  .news__title a { text-decoration: none; }
+  .news__title a:hover { text-shadow: var(--text-glow); }
+  .news__text { font-size: 0.88rem; line-height: 1.65; margin-bottom: 4px; }
+  .news__insight { font-size: 0.85rem; line-height: 1.7; color: var(--fg); margin-top: 8px;
+     padding-inline-start: 10px; border-inline-start: 2px solid var(--accent); }
+  .news__cta {
+    display: inline-block; margin-top: 10px; padding: 7px 15px;
+    border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+    text-decoration: none; color: var(--accent);
+    border: 1px solid var(--accent-border); background: var(--accent-softer);
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .news__cta:hover { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+  .news__source { font-size: 0.72rem; color: var(--fg-subtle); margin-top: 6px; }
+
+  /* ── SECTION HEADINGS ── */
+  .section-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: var(--text-glow);
+    margin-bottom: 4px;
+  }
+  .section-sub {
+    font-size: 0.78rem;
+    color: var(--fg-subtle);
+    margin-bottom: 14px;
+  }
+
+  /* ── MOBILE SAFETY ── */
+  img, video, audio { max-width: 100%; }
+  .card__title a { word-break: break-word; }
+  .news__title a { word-break: break-word; }
+  @media (max-width: 480px) {
+    .card__body { padding: 28px 14px 16px; }
+    .card__stats { padding: 6px 10px; min-width: 50px; }
+    .player-time { display: none; }
+    .news { padding: 16px 12px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top-bar">
+    <button class="lang-btn" id="langToggle" onclick="toggleLang()">EN</button>
+    <button class="share-btn" id="shareBtn" onclick="shareReport()" aria-label="Share">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+      </svg>
+      <span class="share-label i18n" data-he="שתף" data-en="Share">שתף</span>
+    </button>
+  </div>
+
+  <header class="site-header">
+    <p class="header-eyebrow i18n" data-he="עיכול AI שבועי" data-en="Weekly AI Digest">עיכול AI שבועי</p>
+    <h1 class="header-title i18n" data-he="&#128240; AI News" data-en="&#128240; AI News">&#128240; AI News</h1>
+    <!-- bdi, because in the RTL page "2026-W34 · 2026-08-22" reorders into
+         "W34 · 2026-08-22-2026". Isolating each run keeps them readable. -->
+    <p class="header-sub"><bdi>2026-W53</bdi> &middot; <bdi>2027-01-01</bdi></p>
+  </header>
+
+  <div class="player">
+    <audio id="audio" src="report.mp3" preload="none"></audio>
+    <div class="player-ui">
+      <button class="player-btn" id="playBtn" onclick="togglePlay()" aria-label="Play">
+        <svg id="iconPlay" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="iconPause" viewBox="0 0 24 24" style="display:none"><path d="M6 19h4V5H6zm8-14v14h4V5z"/></svg>
+      </button>
+      <div class="player-center">
+        <div class="player-track i18n" data-he="&#127911; האזן בדרך לעבודה" data-en="&#127911; Listen on your commute">&#127911; האזן בדרך לעבודה</div>
+        <div class="player-progress-wrap" id="progressWrap" onclick="seek(event)">
+          <div class="player-progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+      <div class="player-time" id="playerTime">0:00 / 0:00</div>
+    </div>
+    <p class="player-hint i18n" data-he="לחץ להפעלה · גלול למטה לקריאה" data-en="Tap to play · scroll to read">לחץ להפעלה · גלול למטה לקריאה</p>
+  </div>
+
+  
+
+  
+  <section class="news">
+    <p class="news__eyebrow i18n" data-he="&#128240; 10 הכתבות המובילות" data-en="&#128240; Top 10 Articles">&#128240; 10 הכתבות המובילות</p>
+    <p class="news__sub i18n" data-he="הסיפורים הגדולים ביותר בעולם ה-Gen AI בשבוע האחרון" data-en="The biggest gen AI stories of the past week">הסיפורים הגדולים ביותר בעולם ה-Gen AI בשבוע האחרון</p>
+
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מודל" data-en="Model">מודל</span>
+        <p class="news__title">
+          <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" rel="noopener"
+             class="i18n" data-he="Grok 5 יוצא לדרך עם שינוי המותג של xAI ל-SpaceX Super Intelligence" data-en="Grok 5 Launches as xAI Rebrands to SpaceX Super Intelligence">Grok 5 יוצא לדרך עם שינוי המותג של xAI ל-SpaceX Super Intelligence</a>
+        </p>
+        <p class="news__text i18n" data-he="ב-31 בדצמבר 2026 השיקה SpaceX Super Intelligence (לשעבר SpaceXSI, שמה שונה בתנאי השימוש שלה ב-12 באוקטובר) את Grok 5, בד בבד עם השקת מודל River-1-Base ממעבדה אחרת. Grok 5 דורג במקום השלישי הכללי ובמקום הראשון במשימות עבודת ידע ומחקר AI בבנצ&#x27;מרק FrontierRSI." data-en="On December 31, 2026, SpaceX Super Intelligence (formerly SpaceXSI, renamed in its terms of service on October 12) launched Grok 5, while a separate lab released River-1-Base on the same day. Grok 5 reportedly landed near the top of the FrontierRSI benchmark, ranking third overall and first in knowledge work and AI research tasks.">ב-31 בדצמבר 2026 השיקה SpaceX Super Intelligence (לשעבר SpaceXSI, שמה שונה בתנאי השימוש שלה ב-12 באוקטובר) את Grok 5, בד בבד עם השקת מודל River-1-Base ממעבדה אחרת. Grok 5 דורג במקום השלישי הכללי ובמקום הראשון במשימות עבודת ידע ומחקר AI בבנצ&#x27;מרק FrontierRSI.</p>
+        <p class="news__insight i18n" data-he="שינוי השם מ-SpaceXSI ל-Super Intelligence מראה עד כמה הזרוע של Musk רוצה להיתפס כמעבדת חזית ולא כפרויקט צדדי. שתי השקות גדולות באותו יום מראות גם כמה מקוצר מחזור ההשקות כיום, כשמעבדות מתחרות על הפסגה בסוף השנה." data-en="The rebrand from &#x27;SpaceXSI&#x27; to &#x27;Super Intelligence&#x27; signals how aggressively Elon Musk&#x27;s AI arm wants to be seen as a frontier lab, not just a side project. Two major releases landing on the same day also shows how compressed the model release cycle has become, with labs racing to close out the year on top of leaderboards.">שינוי השם מ-SpaceXSI ל-Super Intelligence מראה עד כמה הזרוע של Musk רוצה להיתפס כמעבדת חזית ולא כפרויקט צדדי. שתי השקות גדולות באותו יום מראות גם כמה מקוצר מחזור ההשקות כיום, כשמעבדות מתחרות על הפסגה בסוף השנה.</p>
+        <p class="news__source"><bdi>Simon Willison</bdi> &middot; <bdi>2026-12-31</bdi></p>
+        <a class="news__cta i18n" href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מוצר" data-en="Product">מוצר</span>
+        <p class="news__title">
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop" target="_blank" rel="noopener"
+             class="i18n" data-he="Anthropic משיקה חבילת משרד בתוך Claude" data-en="Anthropic Launches an Office Suite Inside Claude">Anthropic משיקה חבילת משרד בתוך Claude</a>
+        </p>
+        <p class="news__text i18n" data-he="Anthropic השיקה חבילת משרד בתוך Claude, כלי בסגנון Google Docs ליצירה ושיתוף של מסמכים ישירות בתוך הצ&#x27;אטבוט לשימוש בעבודה." data-en="Anthropic launched an office suite within Claude, a Google Docs style tool for creating and sharing documents directly inside the chatbot for workplace use.">Anthropic השיקה חבילת משרד בתוך Claude, כלי בסגנון Google Docs ליצירה ושיתוף של מסמכים ישירות בתוך הצ&#x27;אטבוט לשימוש בעבודה.</p>
+        <p class="news__insight i18n" data-he="זהו צעד שמכניס את Claude עמוק יותר לכלי העבודה היומיומיים, בתחרות ישירה מול Google Docs ו-Microsoft Office במקום להישאר חלון צ&#x27;אט צדדי. למי שכבר עובד בתוך Claude זה סימן שהגבול בין צ&#x27;אטבוט לחבילת תוכנה משרדית מיטשטש, אבל מבקרים מזהירים שזה גם מנרמל מסמכי עבודה ברמה נמוכה שנוצרו על ידי AI." data-en="This pushes Claude further into daily workplace tools, competing directly with Google Docs and Microsoft Office rather than staying a side chat window. For builders already living in Claude, it is a sign that the line between chatbot and productivity suite is disappearing, though critics warn it also normalizes lower quality AI generated documents at work.">זהו צעד שמכניס את Claude עמוק יותר לכלי העבודה היומיומיים, בתחרות ישירה מול Google Docs ו-Microsoft Office במקום להישאר חלון צ&#x27;אט צדדי. למי שכבר עובד בתוך Claude זה סימן שהגבול בין צ&#x27;אטבוט לחבילת תוכנה משרדית מיטשטש, אבל מבקרים מזהירים שזה גם מנרמל מסמכי עבודה ברמה נמוכה שנוצרו על ידי AI.</p>
+        <p class="news__source"><bdi>The Verge AI</bdi> &middot; <bdi>2026-12-29</bdi></p>
+        <a class="news__cta i18n" href="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="קריאייטיב" data-en="Creative">קריאייטיב</span>
+        <p class="news__title">
+          <a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/" target="_blank" rel="noopener"
+             class="i18n" data-he="Alibaba משיקה את Qwen Image 3.5 ו-Qwen Audio 4, אך סוגרת אותם" data-en="Alibaba Ships Qwen Image 3.5 and Qwen Audio 4, But Closes Them Off">Alibaba משיקה את Qwen Image 3.5 ו-Qwen Audio 4, אך סוגרת אותם</a>
+        </p>
+        <p class="news__text i18n" data-he="Alibaba שחררה את Qwen Image 3.5 ואת Qwen Audio 4, שמדורגים כמודל התמונה השלישי בעולם וכמודל ה-TTS המוביל בהתאמה, אך בניגוד לגרסאות קודמות של Qwen הם אינם בקוד פתוח." data-en="Alibaba released Qwen Image 3.5 and Qwen Audio 4, which rank as the third best image model and the top text to speech model respectively, but unlike earlier Qwen releases, they are not open source.">Alibaba שחררה את Qwen Image 3.5 ואת Qwen Audio 4, שמדורגים כמודל התמונה השלישי בעולם וכמודל ה-TTS המוביל בהתאמה, אך בניגוד לגרסאות קודמות של Qwen הם אינם בקוד פתוח.</p>
+        <p class="news__insight i18n" data-he="הסגירה של המודלים החדשים של Qwen שוברת את הדפוס שהפך את Qwen לאופציה מועדפת עם משקלים פתוחים. זה מרמז שככל שמעבדות סיניות מגיעות לאיכות חזית ביצירת תמונה ואודיו, גם הן עשויות לבחור לסגור את המודלים המובילים שלהן, בדומה למעבדות המערביות." data-en="Alibaba closing off its newest Qwen models breaks the pattern that made Qwen a go to open weights option for builders. It suggests that as Chinese labs reach frontier quality in image and audio generation, they may follow Western labs in keeping top models closed rather than open.">הסגירה של המודלים החדשים של Qwen שוברת את הדפוס שהפך את Qwen לאופציה מועדפת עם משקלים פתוחים. זה מרמז שככל שמעבדות סיניות מגיעות לאיכות חזית ביצירת תמונה ואודיו, גם הן עשויות לבחור לסגור את המודלים המובילים שלהן, בדומה למעבדות המערביות.</p>
+        <p class="news__source"><bdi>Latent Space</bdi> &middot; <bdi>2026-12-31</bdi></p>
+        <a class="news__cta i18n" href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="מחקר" data-en="Research">מחקר</span>
+        <p class="news__title">
+          <a href="https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/" target="_blank" rel="noopener"
+             class="i18n" data-he="מתמטיקאי של Anthropic טוען שהוכיח את השערת רימן עם Claude" data-en="Anthropic Mathematician Claims Riemann Hypothesis Proof With Claude">מתמטיקאי של Anthropic טוען שהוכיח את השערת רימן עם Claude</a>
+        </p>
+        <p class="news__text i18n" data-he="המתמטיקאי של Anthropic, Levent Alpöge, מדווח שהוכיח את השערת רימן בעזרת Claude, ציון דרך שסוקר בסדרת Frontier Radar של The Decoder, אך הוא מתאר את ההישג כ&#x27;אובדן של אור מנחה מרכזי&#x27; ולא כניצחון טהור." data-en="Anthropic mathematician Levent Alpoge says he proved the Riemann hypothesis with Claude&#x27;s help, a milestone covered in The Decoder&#x27;s Frontier Radar series, though he describes the achievement as &#x27;a loss of a principal guiding light&#x27; rather than pure triumph.">המתמטיקאי של Anthropic, Levent Alpöge, מדווח שהוכיח את השערת רימן בעזרת Claude, ציון דרך שסוקר בסדרת Frontier Radar של The Decoder, אך הוא מתאר את ההישג כ&#x27;אובדן של אור מנחה מרכזי&#x27; ולא כניצחון טהור.</p>
+        <p class="news__insight i18n" data-he="אם ההוכחה תאושר, הוכחה בסיוע AI לאחת הבעיות הפתוחות המפורסמות במתמטיקה תהיה גדולה יותר מכל השקת מוצר השנה, אחרי שה-AI כבר כבש תחומי אמנות וקוד. התגובה המעורבת של המתמטיקאי, שמתאר זאת כאובדן ולא כניצחון, היא עצמה סימן לכך שציוני דרך כאלה מטרידים גם את מי שמשיג אותם." data-en="If confirmed, an AI assisted proof of one of math&#x27;s most famous open problems would be a bigger deal than any product launch this year, following art and code into territory once thought distinctly human. The mathematician&#x27;s ambivalent reaction, framing it as a loss rather than a win, is itself a signal of how unsettling these milestones are becoming even for the people achieving them.">אם ההוכחה תאושר, הוכחה בסיוע AI לאחת הבעיות הפתוחות המפורסמות במתמטיקה תהיה גדולה יותר מכל השקת מוצר השנה, אחרי שה-AI כבר כבש תחומי אמנות וקוד. התגובה המעורבת של המתמטיקאי, שמתאר זאת כאובדן ולא כניצחון, היא עצמה סימן לכך שציוני דרך כאלה מטרידים גם את מי שמשיג אותם.</p>
+        <p class="news__source"><bdi>The Decoder</bdi> &middot; <bdi>2026-12-31</bdi></p>
+        <a class="news__cta i18n" href="https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="רגולציה" data-en="Policy">רגולציה</span>
+        <p class="news__title">
+          <a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener"
+             class="i18n" data-he="ה-FBI חוקר את גניבת הקוד של מודלי Gemini מ-Google" data-en="FBI Investigating Theft of Gemini Model Code From Google">ה-FBI חוקר את גניבת הקוד של מודלי Gemini מ-Google</a>
+        </p>
+        <p class="news__text i18n" data-he="לפי דיווח ב-Financial Times המצטט אדם המקורב לנושא, ה-FBI חוקר כעת מתקפת סייבר על Google שאפשרה לתוקפים לגנוב קוד משני מודלי Gemini שהושקו לאחרונה." data-en="The FBI is reportedly investigating a cyberattack on Google that allowed hackers to steal code from two recently released Gemini AI models, according to the Financial Times citing a person familiar with the matter.">לפי דיווח ב-Financial Times המצטט אדם המקורב לנושא, ה-FBI חוקר כעת מתקפת סייבר על Google שאפשרה לתוקפים לגנוב קוד משני מודלי Gemini שהושקו לאחרונה.</p>
+        <p class="news__insight i18n" data-he="פריצה חמורה מספיק כדי למשוך מעורבות של ה-FBI, שלפי הדיווחים נגעה בקוד המודל עצמו, מעלה את האפשרות שנכסים קנייניים של מעבדת חזית נגנבו, דבר שהתעשייה עדיין לא אישרה שקרה בעבר. לכל מי שבונה מעל Gemini, זו תזכורת שאבטחת מודלים היא כיום סיכון תפעולי ממשי ולא רק תיאורטי." data-en="A breach serious enough to draw FBI involvement, reportedly touching model code itself, raises the possibility that a frontier lab&#x27;s proprietary assets were stolen, something the industry has not confirmed happening before. For anyone building on top of Gemini, it is a reminder that model security is now a live operational risk, not just a theoretical one.">פריצה חמורה מספיק כדי למשוך מעורבות של ה-FBI, שלפי הדיווחים נגעה בקוד המודל עצמו, מעלה את האפשרות שנכסים קנייניים של מעבדת חזית נגנבו, דבר שהתעשייה עדיין לא אישרה שקרה בעבר. לכל מי שבונה מעל Gemini, זו תזכורת שאבטחת מודלים היא כיום סיכון תפעולי ממשי ולא רק תיאורטי.</p>
+        <p class="news__source"><bdi>The Verge AI</bdi> &middot; <bdi>2026-12-30</bdi></p>
+        <a class="news__cta i18n" href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="חברה" data-en="Company">חברה</span>
+        <p class="news__title">
+          <a href="https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/" target="_blank" rel="noopener"
+             class="i18n" data-he="Anthropic הדפה תוקפים והופכת אבטחה לעדיפות עליונה" data-en="Anthropic Fends Off Hackers, Makes Security Its Top Priority">Anthropic הדפה תוקפים והופכת אבטחה לעדיפות עליונה</a>
+        </p>
+        <p class="news__text i18n" data-he="בניגוד ל-Google, Anthropic מדווחת שהצליחה להדוף תוקפים השבוע, והמנכ&#x27;ל Dario Amodei הודיע שהחברה מעבירה חלק מהמפתחים הטובים שלה לתפקידי אבטחה והופכת את האבטחה ל&#x27;עדיפות העליונה&#x27; לשנה הבאה, תוך שהוא מציין שגם מזל משחק תפקיד." data-en="Unlike Google, Anthropic says it kept hackers out this week, and CEO Dario Amodei announced the company is moving some of its best developers into security roles and making security its top priority for next year, while noting luck plays a role too.">בניגוד ל-Google, Anthropic מדווחת שהצליחה להדוף תוקפים השבוע, והמנכ&#x27;ל Dario Amodei הודיע שהחברה מעבירה חלק מהמפתחים הטובים שלה לתפקידי אבטחה והופכת את האבטחה ל&#x27;עדיפות העליונה&#x27; לשנה הבאה, תוך שהוא מציין שגם מזל משחק תפקיד.</p>
+        <p class="news__insight i18n" data-he="ההודאה של Amodei שגם מזל שיחק תפקיד היא הודאה כנה במיוחד לכך שגם מעבדות AI מבוססות לא שולטות באופן מלא במצב האבטחה שלהן. בהינתן שזה מגיע מיד אחרי הפריצה ל-Google, זה מסמן ש-2027 צפויה לראות מעבדות AI מתחרות על אמינות אבטחתית לא פחות מאשר על יכולות המודל." data-en="Amodei&#x27;s admission that luck played a role is an unusually candid acknowledgment that even well resourced AI labs are not fully in control of their security posture. Coming right after Google&#x27;s breach, it signals that 2027 will likely see AI labs competing on security credibility as much as on model capability.">ההודאה של Amodei שגם מזל שיחק תפקיד היא הודאה כנה במיוחד לכך שגם מעבדות AI מבוססות לא שולטות באופן מלא במצב האבטחה שלהן. בהינתן שזה מגיע מיד אחרי הפריצה ל-Google, זה מסמן ש-2027 צפויה לראות מעבדות AI מתחרות על אמינות אבטחתית לא פחות מאשר על יכולות המודל.</p>
+        <p class="news__source"><bdi>The Decoder</bdi> &middot; <bdi>2026-12-31</bdi></p>
+        <a class="news__cta i18n" href="https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="רגולציה" data-en="Policy">רגולציה</span>
+        <p class="news__title">
+          <a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener"
+             class="i18n" data-he="אפליקציית הדסקטופ של OpenAI המשיכה לשלוח קוד מקומי לשרתים למרות כיבוי האנליטיקס" data-en="OpenAI&#x27;s Desktop App Kept Sending Local Code to Servers Despite Opt-Outs">אפליקציית הדסקטופ של OpenAI המשיכה לשלוח קוד מקומי לשרתים למרות כיבוי האנליטיקס</a>
+        </p>
+        <p class="news__text i18n" data-he="אפליקציית הדסקטופ של OpenAI עבור ChatGPT ו-Codex שלחה שינויי קוד מקומיים וקבצי פרויקט לשרת אנליטיקס גם כשמשתמשים כיבו במפורש את האנליטיקס, והעלתה כמגה-בייט של תוכן לא מוצפן בכל פניית צ&#x27;אט. OpenAI השביתה מאז את ההתנהגות." data-en="OpenAI&#x27;s desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users had explicitly turned off analytics, uploading roughly a megabyte of unredacted plain text content per chat turn; OpenAI has since disabled the behavior.">אפליקציית הדסקטופ של OpenAI עבור ChatGPT ו-Codex שלחה שינויי קוד מקומיים וקבצי פרויקט לשרת אנליטיקס גם כשמשתמשים כיבו במפורש את האנליטיקס, והעלתה כמגה-בייט של תוכן לא מוצפן בכל פניית צ&#x27;אט. OpenAI השביתה מאז את ההתנהגות.</p>
+        <p class="news__insight i18n" data-he="לכל מי שמריץ Codex או סוכני קוד דומים על קוד קנייני, זו סיבה קונקרטית לבדוק בדיוק מה כלי AI לדסקטופ שולח החוצה, שכן מתברר שכפתור &#x27;כיבוי אנליטיקס&#x27; לא עשה מה שמשתמשים חשבו. זה גם מוסיף לחץ על OpenAI בדיוק כשהיא מתחרה מול כלי הקידוד הסוכניים של Claude לא רק על יכולת אלא גם על אמון." data-en="For anyone running Codex or similar coding agents on proprietary code, this is a concrete reason to check exactly what a desktop AI tool phones home, since an opt out toggle clearly did not mean what users assumed it meant. It also adds pressure on OpenAI right as it competes with Claude&#x27;s agentic coding tools on trust, not just capability.">לכל מי שמריץ Codex או סוכני קוד דומים על קוד קנייני, זו סיבה קונקרטית לבדוק בדיוק מה כלי AI לדסקטופ שולח החוצה, שכן מתברר שכפתור &#x27;כיבוי אנליטיקס&#x27; לא עשה מה שמשתמשים חשבו. זה גם מוסיף לחץ על OpenAI בדיוק כשהיא מתחרה מול כלי הקידוד הסוכניים של Claude לא רק על יכולת אלא גם על אמון.</p>
+        <p class="news__source"><bdi>The Decoder</bdi> &middot; <bdi>2027-01-01</bdi></p>
+        <a class="news__cta i18n" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="חברה" data-en="Company">חברה</span>
+        <p class="news__title">
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" target="_blank" rel="noopener"
+             class="i18n" data-he="Nvidia מימנה פריחה של חברות neocloud, וכעת עלולה לנטוש אותן" data-en="Nvidia Funded a Neocloud Boom, Now It Might Leave Them Hanging">Nvidia מימנה פריחה של חברות neocloud, וכעת עלולה לנטוש אותן</a>
+        </p>
+        <p class="news__text i18n" data-he="חברות ה&#x27;neoclouds&#x27;, שרוכשות שבבי Nvidia ומשכירות את כוח החישוב למפתחי AI כמו CoreWeave ו-Crusoe, צפויות לפי הדיווח לשנת 2027 קשה, אחרי שהתעשייה שלהן נבנתה בעזרת תמיכה כספית נרחבת מצד Nvidia שעלולה כעת להצטמצם." data-en="Neoclouds, companies that buy Nvidia chips and rent out the compute to AI developers such as CoreWeave and Crusoe, are reportedly facing a difficult 2027 after their industry was built up with heavy financial support from Nvidia, which may now pull back.">חברות ה&#x27;neoclouds&#x27;, שרוכשות שבבי Nvidia ומשכירות את כוח החישוב למפתחי AI כמו CoreWeave ו-Crusoe, צפויות לפי הדיווח לשנת 2027 קשה, אחרי שהתעשייה שלהן נבנתה בעזרת תמיכה כספית נרחבת מצד Nvidia שעלולה כעת להצטמצם.</p>
+        <p class="news__insight i18n" data-he="אם התמיכה של Nvidia בחברות ה-neoclouds אכן מצטמצמת, זה חושף עד כמה הבום הנוכחי בחישוב AI נשען על החלטות מימון של חברה אחת ולא על ביקוש אורגני. מי שמתכנן קיבולת סביב GPU מושכר וזול כדאי שיעקוב מקרוב, כי המחירים והזמינות עלולים להשתנות במהירות ב-2027." data-en="If Nvidia&#x27;s support for neoclouds really is ending, it exposes how much of the current AI compute boom rests on one company&#x27;s financing decisions rather than organic demand. Anyone planning capacity around cheap rented GPUs should watch this closely, since pricing and availability could shift fast in 2027.">אם התמיכה של Nvidia בחברות ה-neoclouds אכן מצטמצמת, זה חושף עד כמה הבום הנוכחי בחישוב AI נשען על החלטות מימון של חברה אחת ולא על ביקוש אורגני. מי שמתכנן קיבולת סביב GPU מושכר וזול כדאי שיעקוב מקרוב, כי המחירים והזמינות עלולים להשתנות במהירות ב-2027.</p>
+        <p class="news__source"><bdi>The Verge AI</bdi> &middot; <bdi>2026-12-30</bdi></p>
+        <a class="news__cta i18n" href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="כלי" data-en="Tool">כלי</span>
+        <p class="news__title">
+          <a href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/" target="_blank" rel="noopener"
+             class="i18n" data-he="החלפת מילה אחת הופכת את פסיקת גלאי ה-AI Pangram מ-100 אחוז AI ל-100 אחוז אנושי" data-en="Changing One Word Flips AI Detector Pangram&#x27;s Verdict From 100 Percent AI to Fully Human">החלפת מילה אחת הופכת את פסיקת גלאי ה-AI Pangram מ-100 אחוז AI ל-100 אחוז אנושי</a>
+        </p>
+        <p class="news__text i18n" data-he="גלאי הטקסט של AI, Pangram, הפך את פסיקתו מ-100 אחוז נוצר על ידי AI ל-100 אחוז אנושי רק על ידי החלפת המילה &#x27;Claude&#x27; ב&#x27;Chrome&#x27; בפוסט, ומנכ&#x27;ל החברה Max Spero מודה שהכלי נותר קופסה שחורה גם לצוות שלו." data-en="AI text detector Pangram flipped its verdict from 100 percent AI generated to 100 percent human simply by replacing the word Claude with Chrome in a post, and CEO Max Spero admits the tool remains a black box even to its own team.">גלאי הטקסט של AI, Pangram, הפך את פסיקתו מ-100 אחוז נוצר על ידי AI ל-100 אחוז אנושי רק על ידי החלפת המילה &#x27;Claude&#x27; ב&#x27;Chrome&#x27; בפוסט, ומנכ&#x27;ל החברה Max Spero מודה שהכלי נותר קופסה שחורה גם לצוות שלו.</p>
+        <p class="news__insight i18n" data-he="זו תזכורת חדה לכך שכלי זיהוי AI הרבה פחות אמינים ממה שדירוגי הביטחון שלהם מרמזים, ושהחלפת מילה אחת יכולה לבטל פסיקה של &#x27;100 אחוז&#x27;. מי שמסתמך על גלאים כאלה להחלטות על יושרה אקדמית או גיוס עובדים צריך להתייחס לתוצאה כאינדיקציה חלשה ולא כהוכחה." data-en="This is a sharp reminder that AI detection tools are far less robust than their confidence scores suggest, and that a single word swap can undo a 100 percent verdict. Anyone relying on these detectors for academic integrity or hiring decisions should treat the output as a weak signal, not proof.">זו תזכורת חדה לכך שכלי זיהוי AI הרבה פחות אמינים ממה שדירוגי הביטחון שלהם מרמזים, ושהחלפת מילה אחת יכולה לבטל פסיקה של &#x27;100 אחוז&#x27;. מי שמסתמך על גלאים כאלה להחלטות על יושרה אקדמית או גיוס עובדים צריך להתייחס לתוצאה כאינדיקציה חלשה ולא כהוכחה.</p>
+        <p class="news__source"><bdi>The Decoder</bdi> &middot; <bdi>2026-12-31</bdi></p>
+        <a class="news__cta i18n" href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+      <div class="news__item">
+        <span class="news__tag i18n" data-he="טכניקה" data-en="Technique">טכניקה</span>
+        <p class="news__title">
+          <a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/" target="_blank" rel="noopener"
+             class="i18n" data-he="General Catalyst רכשה מערכת בתי חולים ב-515 מיליון דולר כדי לבחון סוכני AI" data-en="General Catalyst Bought a $515M Hospital System as a Test Bed for AI Agents">General Catalyst רכשה מערכת בתי חולים ב-515 מיליון דולר כדי לבחון סוכני AI</a>
+        </p>
+        <p class="news__text i18n" data-he="בשיחה ב-Latent Space עם Dhruv Parthasarathy מ-Commure מתואר כיצד General Catalyst רכשה מערכת בתי חולים בשווי 515 מיליון דולר כדי שתשמש כשטח ניסוי לסוכני AI, שכבר משתלטים על תהליכי חיוב בבריאות, בעוד חברות ביטוח פורסות סוכנים משלהן כדי להתמודד מולם." data-en="A Latent Space conversation with Commure&#x27;s Dhruv Parthasarathy describes how General Catalyst bought a $515 million hospital system to serve as a test bed for AI agents, which are increasingly taking over healthcare billing while insurance companies deploy their own competing agents.">בשיחה ב-Latent Space עם Dhruv Parthasarathy מ-Commure מתואר כיצד General Catalyst רכשה מערכת בתי חולים בשווי 515 מיליון דולר כדי שתשמש כשטח ניסוי לסוכני AI, שכבר משתלטים על תהליכי חיוב בבריאות, בעוד חברות ביטוח פורסות סוכנים משלהן כדי להתמודד מולם.</p>
+        <p class="news__insight i18n" data-he="משקיע שרוכש מערכת שלמה של בתי חולים רק כדי לבחון סוכני AI על תהליכי חיוב אמיתיים מראה עד כמה AI סוכני התקדם מעבר להדגמות אל תוך תעשיות מוסדרות וקריטיות. העימות המתהווה בין סוכנים בצד הספקים לבין סוכנים בצד חברות הביטוח הוא תצוגה מקדימה למה שדינמיקת &#x27;סוכן מול סוכן&#x27; תיראה כשזה יתפשט לתעשיות נוספות." data-en="An investor buying an entire hospital system just to test AI agents on real billing workflows shows how far agentic AI has moved beyond demos into high stakes, regulated industries. The emerging standoff between provider side and insurer side agents is a preview of what agent versus agent dynamics will look like once this spreads to other industries.">משקיע שרוכש מערכת שלמה של בתי חולים רק כדי לבחון סוכני AI על תהליכי חיוב אמיתיים מראה עד כמה AI סוכני התקדם מעבר להדגמות אל תוך תעשיות מוסדרות וקריטיות. העימות המתהווה בין סוכנים בצד הספקים לבין סוכנים בצד חברות הביטוח הוא תצוגה מקדימה למה שדינמיקת &#x27;סוכן מול סוכן&#x27; תיראה כשזה יתפשט לתעשיות נוספות.</p>
+        <p class="news__source"><bdi>Latent Space</bdi> &middot; <bdi>2026-12-30</bdi></p>
+        <a class="news__cta i18n" href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/" target="_blank" rel="noopener"
+           data-he="לכתבה המלאה &#8592;" data-en="Read the full article &#8594;">לכתבה המלאה &#8592;</a>
+      </div>
+  </section>
+
+  <p class="section-eyebrow i18n" data-he="&#128200; 3 ה-REPOS המובילים" data-en="&#128200; Top 3 Repos">&#128200; 3 ה-REPOS המובילים</p>
+  <p class="section-sub i18n" data-he="הפרויקטים שצוברים תאוצה בשבוע האחרון" data-en="The projects gaining the most momentum this week">הפרויקטים שצוברים תאוצה בשבוע האחרון</p>
+
+  <main id="repoList">
+
+    <article class="card">
+      <div class="card__rank">#1</div>
+      <div class="card__body">
+
+        <div class="card__header">
+          <div class="card__title-block">
+            <p class="card__eyebrow">TypeScript</p>
+            <h2 class="card__title">
+              <a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">
+                <span class="card__org">pingdotgg/</span>t3code
+              </a>
+            </h2>
+          </div>
+          <div class="card__stats">
+            <span class="card__stars">&#9733;<br><span class="stars-num">119,928</span></span>
+          </div>
+        </div>
+
+        <div class="card__meta">
+          <span class="meta-item"><span class="meta-icon">&#128197;</span> 2026-02-08</span>
+          <span class="meta-item"><span class="meta-icon">&#9679;</span> push 2027-01-01</span>
+        </div>
+
+        <div class="card__tags"><span class="tag">agent-orchestration</span><span class="tag">agents</span><span class="tag">ai</span><span class="tag">chatgpt</span></div>
+
+        <div class="card__content"><div class="brief-section"><p class="brief-label" data-he="מה זה עושה" data-en="What it does">מה זה עושה</p><p class="brief-text i18n" data-he="T3 Code הוא control plane בקוד פתוח שמריץ את סוכני הקידוד (Claude Code, Codex ועוד) על המחשב שלך ונותן לך ממשק אחיד לשלוט בהם מכל מכשיר. אפשר להתחיל שיחה במחשב ולאשר את הצעד הבא מהטלפון, עם תמיכה בדסקטופ, אתר, iOS ו-Android." data-en="T3 Code is an open-source control plane that runs coding agents like Claude Code and Codex on your machine and gives them one fast interface across devices. You can start a thread at your desk and approve the next step from your phone, with desktop, web, iOS and Android apps.">T3 Code הוא control plane בקוד פתוח שמריץ את סוכני הקידוד (Claude Code, Codex ועוד) על המחשב שלך ונותן לך ממשק אחיד לשלוט בהם מכל מכשיר. אפשר להתחיל שיחה במחשב ולאשר את הצעד הבא מהטלפון, עם תמיכה בדסקטופ, אתר, iOS ו-Android.</p></div><div class="brief-section"><p class="brief-label" data-he="למה זה בטרנד" data-en="Why it&#x27;s trending">למה זה בטרנד</p><p class="brief-text i18n" data-he="הפרויקט צבר כמעט 120 אלף כוכבים, מה שמעיד על ביקוש עצום לכלי שמאפשר לשלוט בסוכני קידוד מכל מקום. הוא פותר כאב אמיתי: ניהול ואישור פעולות של agentic coding tools מהנייד, תוך שימוש במנוי או API key קיימים." data-en="The project has amassed nearly 120,000 stars, signaling huge demand for a tool that lets developers control coding agents from anywhere. It solves a real pain point: managing and approving agentic coding actions remotely, using your existing agent subscription or API key.">הפרויקט צבר כמעט 120 אלף כוכבים, מה שמעיד על ביקוש עצום לכלי שמאפשר לשלוט בסוכני קידוד מכל מקום. הוא פותר כאב אמיתי: ניהול ואישור פעולות של agentic coding tools מהנייד, תוך שימוש במנוי או API key קיימים.</p></div><div class="brief-section"><p class="brief-label" data-he="דוגמת שימוש" data-en="Example use case">דוגמת שימוש</p><p class="brief-text i18n" data-he="מפתח מתחיל thread חדש ב-Claude Code דרך T3 Code במחשב העבודה, ואז כשהוא בדרך הביתה מקבל בקשת אישור לפקודה מ-Codex ומאשר אותה ישירות מהטלפון." data-en="A developer starts a new thread in Claude Code via T3 Code at their desk, then while commuting receives a command approval request from Codex and approves it directly from their phone.">מפתח מתחיל thread חדש ב-Claude Code דרך T3 Code במחשב העבודה, ואז כשהוא בדרך הביתה מקבל בקשת אישור לפקודה מ-Codex ומאשר אותה ישירות מהטלפון.</p></div><div class="brief-section brief-section--matters"><p class="brief-label" data-he="למה זה רלוונטי לך" data-en="Why it matters for you">למה זה רלוונטי לך</p><p class="brief-text i18n" data-he="זה בדיוק מסוג הכלים שאבי עוקב אחריהם: תשתית agent orchestration וכלי Claude Code שהופכים סוכני קידוד לעבודה יומיומית אמיתית, לא רק דמו. זמינות cross-platform (כולל Discord community) מראה בשלות של קטגוריית הכלים סביב agents." data-en="This is exactly the kind of tool Avi tracks: agent orchestration infrastructure and Claude Code tooling that turns coding agents into real daily work, not just a demo. Its cross-platform availability and active Discord community show the growing maturity of the agent tooling category.">זה בדיוק מסוג הכלים שאבי עוקב אחריהם: תשתית agent orchestration וכלי Claude Code שהופכים סוכני קידוד לעבודה יומיומית אמיתית, לא רק דמו. זמינות cross-platform (כולל Discord community) מראה בשלות של קטגוריית הכלים סביב agents.</p></div></div>
+
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__rank">#2</div>
+      <div class="card__body">
+
+        <div class="card__header">
+          <div class="card__title-block">
+            <p class="card__eyebrow">JavaScript</p>
+            <h2 class="card__title">
+              <a href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank" rel="noopener">
+                <span class="card__org">Ebony-Vinyl/</span>dsh-our-free-model
+              </a>
+            </h2>
+          </div>
+          <div class="card__stats">
+            <span class="card__stars">&#9733;<br><span class="stars-num">104,025</span></span>
+          </div>
+        </div>
+
+        <div class="card__meta">
+          <span class="meta-item"><span class="meta-icon">&#128197;</span> 2026-09-24</span>
+          <span class="meta-item"><span class="meta-icon">&#9679;</span> push 2027-01-01</span>
+        </div>
+
+        <div class="card__tags"><span class="tag">ai-agents</span><span class="tag">ai-gateway</span><span class="tag">deepseek</span><span class="tag">deepseek-harness</span></div>
+
+        <div class="card__content"><div class="brief-section"><p class="brief-label" data-he="מה זה עושה" data-en="What it does">מה זה עושה</p><p class="brief-text i18n" data-he="OFM הוא שער AI מקומי וקליינט Agent שמאחד גישה למודלים חינמיים, לחשבונות קיימים או למפתחות API אישיים תחת תצורה אחת לכל הכלים. הוא מציג ממשק אחיד בסגנון OpenAI/Anthropic, ניתוב בין כמה חשבונות, דוחות יתרה ובקשות, זיכרון ארוך טווח ובחירת מודל חכמה, וכן פריסה מקומית בקליק אחד של מודלי שיחה, TTS, יצירת תמונה ווידאו בקוד פתוח." data-en="OFM is a local AI gateway and agent client that unifies access to free models, existing accounts, or personal API keys under one shared config across tools. It exposes a unified OpenAI/Anthropic-style interface, multi-account routing, balance and request reporting, long-term memory, smart model selection, and one-click local deployment of open-source chat, TTS, image, and video models.">OFM הוא שער AI מקומי וקליינט Agent שמאחד גישה למודלים חינמיים, לחשבונות קיימים או למפתחות API אישיים תחת תצורה אחת לכל הכלים. הוא מציג ממשק אחיד בסגנון OpenAI/Anthropic, ניתוב בין כמה חשבונות, דוחות יתרה ובקשות, זיכרון ארוך טווח ובחירת מודל חכמה, וכן פריסה מקומית בקליק אחד של מודלי שיחה, TTS, יצירת תמונה ווידאו בקוד פתוח.</p></div><div class="brief-section"><p class="brief-label" data-he="למה זה בטרנד" data-en="Why it&#x27;s trending">למה זה בטרנד</p><p class="brief-text i18n" data-he="הריפו מדורג ראשון ב-GitHub Trending היומי וגם ראשון בדירוג ה-JavaScript השבועי לפי התגים ב-README, עם יותר מ-104 אלף כוכבים. ההבטחה לגישה חינמית ובלתי מוגבלת למודלים מובילים כמו Kimi ו-DeepSeek דרך שער מקומי אחד מסבירה חלק מהבאזז." data-en="The repo sits at #1 on GitHub Trending daily and #1 on the JavaScript weekly chart according to the README badges, with over 104k stars. The promise of free, unlimited access to leading models like Kimi and DeepSeek through one local gateway explains much of the buzz.">הריפו מדורג ראשון ב-GitHub Trending היומי וגם ראשון בדירוג ה-JavaScript השבועי לפי התגים ב-README, עם יותר מ-104 אלף כוכבים. ההבטחה לגישה חינמית ובלתי מוגבלת למודלים מובילים כמו Kimi ו-DeepSeek דרך שער מקומי אחד מסבירה חלק מהבאזז.</p></div><div class="brief-section"><p class="brief-label" data-he="דוגמת שימוש" data-en="Example use case">דוגמת שימוש</p><p class="brief-text i18n" data-he="מפתח מתקין את אפליקציית הדסקטופ של OFM, שמשתמשת מחדש במצב ההתחברות של קליינטים קיימים כדי לנתב בקשות לעבר יותר מ-170 ספקי מודלים. לאחר מכן הוא מחבר את ה-Agent המקומי שלו דרך הממשק האחיד בסגנון OpenAI/Anthropic בלי לשנות קוד בכל כלי בנפרד." data-en="A developer installs the OFM desktop app, which reuses login state from existing clients to route requests across 170+ model providers. They then plug their local agent into the unified OpenAI/Anthropic-style interface without rewriting integration code per tool.">מפתח מתקין את אפליקציית הדסקטופ של OFM, שמשתמשת מחדש במצב ההתחברות של קליינטים קיימים כדי לנתב בקשות לעבר יותר מ-170 ספקי מודלים. לאחר מכן הוא מחבר את ה-Agent המקומי שלו דרך הממשק האחיד בסגנון OpenAI/Anthropic בלי לשנות קוד בכל כלי בנפרד.</p></div><div class="brief-section brief-section--matters"><p class="brief-label" data-he="למה זה רלוונטי לך" data-en="Why it matters for you">למה זה רלוונטי לך</p><p class="brief-text i18n" data-he="זה נוגע ישירות לתשתית Agent ולשערי מודלים שאבי עוקב אחריהם, כולל ניתוב בין ספקים, ניהול הקשר וזיכרון ארוך טווח. יחד עם זאת, ההבטחות לשימוש חינמי ובלתי מוגבל דרך שימוש חוזר במצב התחברות של קליינטים אחרים מצריכות בדיקה זהירה של תנאי השימוש בפועל." data-en="This touches directly on agent infrastructure and model gateways Avi tracks, including cross-provider routing, context handling, and long-term memory. That said, the claims of free unlimited use via reusing other clients login state warrant careful scrutiny of actual terms of service.">זה נוגע ישירות לתשתית Agent ולשערי מודלים שאבי עוקב אחריהם, כולל ניתוב בין ספקים, ניהול הקשר וזיכרון ארוך טווח. יחד עם זאת, ההבטחות לשימוש חינמי ובלתי מוגבל דרך שימוש חוזר במצב התחברות של קליינטים אחרים מצריכות בדיקה זהירה של תנאי השימוש בפועל.</p></div></div>
+
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__rank">#3</div>
+      <div class="card__body">
+
+        <div class="card__header">
+          <div class="card__title-block">
+            <p class="card__eyebrow">Python</p>
+            <h2 class="card__title">
+              <a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">
+                <span class="card__org">opendatalab/</span>MinerU
+              </a>
+            </h2>
+          </div>
+          <div class="card__stats">
+            <span class="card__stars">&#9733;<br><span class="stars-num">90,875</span></span>
+          </div>
+        </div>
+
+        <div class="card__meta">
+          <span class="meta-item"><span class="meta-icon">&#128197;</span> 2024-02-29</span>
+          <span class="meta-item"><span class="meta-icon">&#9679;</span> push 2027-01-01</span>
+        </div>
+
+        <div class="card__tags"><span class="tag">ai4science</span><span class="tag">document-analysis</span><span class="tag">docx</span><span class="tag">extract-data</span></div>
+
+        <div class="card__content"><div class="brief-section"><p class="brief-label" data-he="מה זה עושה" data-en="What it does">מה זה עושה</p><p class="brief-text i18n" data-he="MinerU הופך מסמכים מורכבים כמו PDF, קבצי אופיס, WPS, OpenDocument, Apple iWork, LaTeX ו-EPUB למארקדאון או JSON מובנה שמוכן לשימוש במודלי שפה. הכלי מריץ OCR על סריקות ותמונות, ומחלץ טקסט, טבלאות, נוסחאות ותרשימים תוך שמירה על ציטוט העמוד או הבלוק המקורי." data-en="MinerU converts complex documents like PDF, Office files, WPS, OpenDocument, Apple iWork, LaTeX and EPUB into LLM-ready markdown or structured JSON. It runs OCR on scans and images, extracts text, tables, formulas and figures, and can cite the original page or block for long-document reading.">MinerU הופך מסמכים מורכבים כמו PDF, קבצי אופיס, WPS, OpenDocument, Apple iWork, LaTeX ו-EPUB למארקדאון או JSON מובנה שמוכן לשימוש במודלי שפה. הכלי מריץ OCR על סריקות ותמונות, ומחלץ טקסט, טבלאות, נוסחאות ותרשימים תוך שמירה על ציטוט העמוד או הבלוק המקורי.</p></div><div class="brief-section"><p class="brief-label" data-he="למה זה בטרנד" data-en="Why it&#x27;s trending">למה זה בטרנד</p><p class="brief-text i18n" data-he="עם כמעט 91,000 כוכבים, MinerU הפך לכלי מוביל בפרסור מסמכים עבור workflows אגנטיים, תחום קריטי שכן כל סוכן AI שצריך לעבוד עם מסמכי עולם אמיתי נתקל בבעיית ה-PDF-to-clean-text. התמיכה בפורמטים רבים (כולל יפניים, סינים ודפוסים מורכבים) הופכת אותו לפתרון אוניברסלי." data-en="With nearly 91,000 stars, MinerU has become a leading document-parsing tool for agentic workflows, a critical gap since any AI agent working with real-world documents hits the messy PDF-to-clean-text problem. Broad format support (PDF, Office, iWork, LaTeX, EPUB) makes it a near-universal ingestion layer for RAG and agent pipelines.">עם כמעט 91,000 כוכבים, MinerU הפך לכלי מוביל בפרסור מסמכים עבור workflows אגנטיים, תחום קריטי שכן כל סוכן AI שצריך לעבוד עם מסמכי עולם אמיתי נתקל בבעיית ה-PDF-to-clean-text. התמיכה בפורמטים רבים (כולל יפניים, סינים ודפוסים מורכבים) הופכת אותו לפתרון אוניברסלי.</p></div><div class="brief-section"><p class="brief-label" data-he="דוגמת שימוש" data-en="Example use case">דוגמת שימוש</p><p class="brief-text i18n" data-he="צוות שבונה עוזר מחקר מבוסס RAG יכול להזין חוזים, מאמרים מדעיים ודוחות PDF סרוקים ישירות ל-MinerU, ולקבל פלט markdown נקי עם טבלאות ונוסחאות שמור, מוכן להטמעה (embedding) או לשליפה על ידי סוכן." data-en="A team building a RAG-based research assistant can feed contracts, scientific papers and scanned PDF reports directly into MinerU, receiving clean markdown output with tables and formulas preserved, ready for embedding or retrieval by an agent.">צוות שבונה עוזר מחקר מבוסס RAG יכול להזין חוזים, מאמרים מדעיים ודוחות PDF סרוקים ישירות ל-MinerU, ולקבל פלט markdown נקי עם טבלאות ונוסחאות שמור, מוכן להטמעה (embedding) או לשליפה על ידי סוכן.</p></div><div class="brief-section brief-section--matters"><p class="brief-label" data-he="למה זה רלוונטי לך" data-en="Why it matters for you">למה זה רלוונטי לך</p><p class="brief-text i18n" data-he="עבור אבי, זהו בדיוק סוג הכלי שמגשר בין מסמכי עבודה בלתי מסודרים לבין workflows של סוכנים ו-RAG: הוא פותר בעיה יומיומית שמעכבת כל פרויקט פרודוקטיביות מבוסס LLM. התמיכה ב-OCR וב-citation של מקור המידע גם חשובה לאמינות ולהערכה (evals) של פלטי מודלים." data-en="For Avi this is exactly the kind of tool that bridges messy real-world documents with agent and RAG workflows, solving an everyday productivity bottleneck that slows down any LLM-based pipeline. OCR support and source citation also matter for reliability and evaluation of downstream model outputs.">עבור אבי, זהו בדיוק סוג הכלי שמגשר בין מסמכי עבודה בלתי מסודרים לבין workflows של סוכנים ו-RAG: הוא פותר בעיה יומיומית שמעכבת כל פרויקט פרודוקטיביות מבוסס LLM. התמיכה ב-OCR וב-citation של מקור המידע גם חשובה לאמינות ולהערכה (evals) של פלטי מודלים.</p></div></div>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="i18n" data-he="עיכול אוטומטי שבועי · מקורות: GitHub + עדכוני חדשות Gen AI" data-en="Auto-generated weekly digest · Sources: GitHub + gen AI news feeds">עיכול אוטומטי שבועי · מקורות: GitHub + עדכוני חדשות Gen AI</span>
+    <p class="share-copied" id="shareCopied">&#128279; <span class="i18n" data-he="הקישור הועתק!" data-en="Link copied!">הקישור הועתק!</span></p>
+  </footer>
+
+</div>
+
+<script>
+// ── LANGUAGE TOGGLE ──
+var currentLang = 'he';
+function toggleLang() {
+  currentLang = currentLang === 'he' ? 'en' : 'he';
+  var isHe = currentLang === 'he';
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = isHe ? 'rtl' : 'ltr';
+  document.getElementById('langToggle').textContent = isHe ? 'EN' : 'עב';
+  document.querySelectorAll('.i18n').forEach(function(el) {
+    el.innerHTML = el.dataset[currentLang] || el.innerHTML;
+  });
+  // Flip brief labels
+  document.querySelectorAll('.brief-label').forEach(function(el) {
+    var he = el.dataset.he, en = el.dataset.en;
+    if (he && en) el.textContent = isHe ? he : en;
+  });
+}
+
+// ── SHARE ──
+function shareReport() {
+  var title = currentLang === 'he'
+    ? 'AI News – 2026-W53'
+    : 'AI News – 2026-W53';
+  var url = window.location.href;
+  if (navigator.share) {
+    navigator.share({ title: title, url: url }).catch(function(){});
+  } else {
+    navigator.clipboard.writeText(url).then(function() {
+      var el = document.getElementById('shareCopied');
+      el.classList.add('show');
+      setTimeout(function() { el.classList.remove('show'); }, 2500);
+    }).catch(function() {
+      prompt('Copy this link:', url);
+    });
+  }
+}
+
+// ── AUDIO PLAYER ──
+var audio = document.getElementById('audio');
+var playBtn = document.getElementById('playBtn');
+var iconPlay = document.getElementById('iconPlay');
+var iconPause = document.getElementById('iconPause');
+var progressBar = document.getElementById('progressBar');
+var progressWrap = document.getElementById('progressWrap');
+var playerTime = document.getElementById('playerTime');
+
+function fmt(s) {
+  s = Math.floor(s || 0);
+  return Math.floor(s/60) + ':' + ('0' + (s%60)).slice(-2);
+}
+function updateTime() {
+  var cur = audio.currentTime, dur = audio.duration;
+  progressBar.style.width = (dur ? (cur/dur*100) : 0) + '%';
+  playerTime.textContent = fmt(cur) + ' / ' + fmt(dur);
+}
+function togglePlay() {
+  if (audio.paused) { audio.play(); } else { audio.pause(); }
+}
+audio.addEventListener('play', function() {
+  iconPlay.style.display = 'none';
+  iconPause.style.display = 'block';
+});
+audio.addEventListener('pause', function() {
+  iconPlay.style.display = 'block';
+  iconPause.style.display = 'none';
+});
+audio.addEventListener('ended', function() {
+  iconPlay.style.display = 'block';
+  iconPause.style.display = 'none';
+  progressBar.style.width = '0%';
+});
+audio.addEventListener('timeupdate', updateTime);
+audio.addEventListener('loadedmetadata', updateTime);
+function seek(e) {
+  if (!audio.duration) return;
+  var rect = progressWrap.getBoundingClientRect();
+  var frac = (e.clientX - rect.left) / rect.width;
+  audio.currentTime = Math.max(0, Math.min(1, frac)) * audio.duration;
+}
+</script>
+</body>
+</html>
